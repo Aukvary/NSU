@@ -75,3 +75,7 @@ def sample_task2(size, return_trials=False):
             np.concatenate(all_ok),
         )
     return sample
+
+
+if __name__ == "__main__":
+    print(uniform_open(10))
