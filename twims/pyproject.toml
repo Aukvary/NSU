@@ -12,6 +12,7 @@ dependencies = [
     "numpy",
     "pyqt6>=6.12.0",
     "scipy",
+    "pandas"
 ]
 
 [project.scripts]
