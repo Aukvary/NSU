@@ -1,0 +1,413 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:freecad="https://www.freecad.org/wiki/index.php?title=Svg_Namespace" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" baseProfile="tiny" height="297mm" version="1.2" viewBox="0 0 2100 2970" width="210mm">
+ <title>FreeCAD SVG Export</title>
+ <desc>Drawing page: Page exported from FreeCAD document: Nut</desc>
+ <defs />
+ <g id="Page" inkscape:groupmode="layer" inkscape:label="TechDraw">
+  <g id="ESKD_A4.svg" style="stroke: none;" transform="scale(10.000000, 10.000000)">
+   <rect fill="#FFFFFF" height="297" id="paper-background" width="210" x="0" y="0" />
+   <path d="M20 5H205V292H20Z M20 237H205V292H20Z M27 237V262 M37 237V262 M60 237V262 M75 237V262 M85 237V292 M155 252V292 M170 252V272 M187 252V272 M20 257H85 M20 262H85 M85 252H205 M155 257H205 M155 272H205 M85 277H205 M20 5H90V19H20Z M8 5H20V125H8Z M8 147H20V292H8Z" fill="none" stroke="#111111" stroke-width="0.5" />
+   <path d="M170 272V277 M160 257V272 M165 257V272 M20 242H85 M20 247H85 M20 252H85 M20 267H85 M20 272H85 M20 277H85 M20 282H85 M20 287H85 M75 262V292 M37 262V292 M13 5V125 M8 65H20 M13 147V292 M8 182H20 M8 207H20 M8 232H20 M8 267H20" fill="none" stroke="#111111" stroke-width="0.25" />
+   <g fill="#111111" font-family="GOST Type AU" font-style="normal">
+    <text data-fit-box="20 257 27 262" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 260.765179) matrix(1 0 -0.267949192431 1 0 0) translate(0 -260.765179)" x="20.2494088" y="260.765179">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Изм.</tspan>
+    </text>
+    <text data-fit-box="27 257 37 262" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 260.749107) matrix(1 0 -0.267949192431 1 0 0) translate(0 -260.749107)" x="27.2549021" y="260.749107">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Лист</tspan>
+    </text>
+    <text data-fit-box="37 257 60 262" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 260.39375) matrix(1 0 -0.267949192431 1 0 0) translate(0 -260.39375)" x="37.2525603" y="260.39375">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">№ докум.</tspan>
+    </text>
+    <text data-fit-box="60 257 75 262" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 260.75) matrix(1 0 -0.267949192431 1 0 0) translate(0 -260.75)" x="60.2525603" y="260.75">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Подп.</tspan>
+    </text>
+    <text data-fit-box="75 257 85 262" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 260.6625) matrix(1 0 -0.267949192431 1 0 0) translate(0 -260.6625)" x="75.2999299" y="260.6625">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Дата</tspan>
+    </text>
+    <text data-fit-box="20 262 37 267" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 265.392857) matrix(1 0 -0.267949192431 1 0 0) translate(0 -265.392857)" x="20.2520818" y="265.392857">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Разраб.</tspan>
+    </text>
+    <text data-fit-box="20 267 37 272" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 270.392857) matrix(1 0 -0.267949192431 1 0 0) translate(0 -270.392857)" x="20.2525603" y="270.392857">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Пров.</tspan>
+    </text>
+    <text data-fit-box="20 272 37 277" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 275.392857) matrix(1 0 -0.267949192431 1 0 0) translate(0 -275.392857)" x="19.716846" y="275.392857">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Т.контр.</tspan>
+    </text>
+    <text data-fit-box="20 282 37 287" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 285.392857) matrix(1 0 -0.267949192431 1 0 0) translate(0 -285.392857)" x="20.2525603" y="285.392857">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Н.контр.</tspan>
+    </text>
+    <text data-fit-box="20 287 37 292" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 290.75) matrix(1 0 -0.267949192431 1 0 0) translate(0 -290.75)" x="20.0739889" y="290.75">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Утв.</tspan>
+    </text>
+    <text data-fit-box="155 252 170 257" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 255.749107) matrix(1 0 -0.267949192431 1 0 0) translate(0 -255.749107)" x="155.254902" y="255.749107">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Лит.</tspan>
+    </text>
+    <text data-fit-box="170 252 187 257" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 255.753571) matrix(1 0 -0.267949192431 1 0 0) translate(0 -255.753571)" x="170.252082" y="255.753571">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Масса</tspan>
+    </text>
+    <text data-fit-box="187 252 205 257" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 255.753571) matrix(1 0 -0.267949192431 1 0 0) translate(0 -255.753571)" x="187.252082" y="255.753571">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Масштаб</tspan>
+    </text>
+    <text data-fit-box="155 272 164 277" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 275.749107) matrix(1 0 -0.267949192431 1 0 0) translate(0 -275.749107)" x="155.254902" y="275.749107">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Лист</tspan>
+    </text>
+    <text data-fit-box="170 272 187 277" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 275.749107) matrix(1 0 -0.267949192431 1 0 0) translate(0 -275.749107)" x="170.254902" y="275.749107">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Листов</tspan>
+    </text>
+    <text data-fit-box="85 237 205 252" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="10.24" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Designation" text-anchor="start" transform="translate(0 247.9975) matrix(1 0 -0.267949192431 1 0 0) translate(0 -247.9975)" x="119.95562" y="247.9975">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">ГОСТ 5915-70</tspan>
+    </text>
+    <text data-fit-box="85 252 155 277" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="10.24" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Title" text-anchor="start" transform="translate(0 268.01) matrix(1 0 -0.267949192431 1 0 0) translate(0 -268.01)" x="84.8971688" y="268.01">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Гайка М6</tspan>
+    </text>
+    <text font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Subtitle" text-anchor="start" transform="translate(0 270) matrix(1 0 -0.267949192431 1 0 0) translate(0 -270)" x="86.5" y="270">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve" />
+    </text>
+    <text data-fit-box="85 277 155 292" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="14.62857143" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Material" text-anchor="start" transform="translate(0 289.5) matrix(1 0 -0.267949192431 1 0 0) translate(0 -289.5)" x="120" y="289.5">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve" />
+    </text>
+    <text data-fit-box="155 277 205 292" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="10.24" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Organization" text-anchor="start" transform="translate(0 287.4775) matrix(1 0 -0.267949192431 1 0 0) translate(0 -287.4775)" x="159.562178" y="287.4775">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">НГУ, 25945</tspan>
+    </text>
+    <text data-fit-box="37 262 75 267" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Author" text-anchor="start" transform="translate(0 265.6625) matrix(1 0 -0.267949192431 1 0 0) translate(0 -265.6625)" x="37.2999299" y="265.6625">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Долгих А. А.</tspan>
+    </text>
+    <text data-fit-box="75 262 85 267" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="2.633142857" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Date" text-anchor="start" transform="translate(0 265.400643) matrix(1 0 -0.267949192431 1 0 0) translate(0 -265.400643)" x="76.1854932" y="265.400643">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">08.12.26</tspan>
+    </text>
+    <text data-fit-box="170 257 187 272" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="14.62857143" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Mass" text-anchor="start" transform="translate(0 269.5) matrix(1 0 -0.267949192431 1 0 0) translate(0 -269.5)" x="178.5" y="269.5">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve" />
+    </text>
+    <text data-fit-box="187 257 205 272" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="14.62857143" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Scale" text-anchor="start" transform="translate(0 269.5) matrix(1 0 -0.267949192431 1 0 0) translate(0 -269.5)" x="188.607194" y="269.5">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">5:1</tspan>
+    </text>
+    <text data-fit-box="164 272 169.5 277" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Sheet" text-anchor="start" transform="translate(0 276.24875) matrix(1 0 -0.267949192431 1 0 0) translate(0 -276.24875)" x="166.888951" y="276.24875">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">1</tspan>
+    </text>
+    <text data-fit-box="190 272 205 277" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Sheets" text-anchor="start" transform="translate(0 276.24875) matrix(1 0 -0.267949192431 1 0 0) translate(0 -276.24875)" x="202.388951" y="276.24875">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">1</tspan>
+    </text>
+    <text data-fit-box="20 5 90 19" data-fit-turn="180" data-width-scale="1" font-family="GOST Type AU" font-size="10.24" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="DesignationRotated" text-anchor="start" transform="rotate(180 55 12) translate(0 15.4975) matrix(1 0 -0.267949192431 1 0 0) translate(0 -15.4975)" x="29.9556202" y="15.4975">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">ГОСТ 5915-70</tspan>
+    </text>
+    <text data-fit-box="8 5 13 65" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 10.5 35) translate(0 36.325) matrix(1 0 -0.267949192431 1 0 0) translate(0 -36.325)" x="-1.32488657" y="36.325">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Перв. примен.</tspan>
+    </text>
+    <text data-fit-box="8 65 13 125" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 10.5 95) translate(0 96.325) matrix(1 0 -0.267949192431 1 0 0) translate(0 -96.325)" x="2.12720182" y="96.325">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Справ. №</tspan>
+    </text>
+    <text data-fit-box="8 147 13 182" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 10.5 164.5) translate(0 166.32125) matrix(1 0 -0.267949192431 1 0 0) translate(0 -166.32125)" x="-1.19618649" y="166.32125">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Подп. и дата</tspan>
+    </text>
+    <text data-fit-box="8 182 13 207" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 10.5 194.5) translate(0 195.8475) matrix(1 0 -0.267949192431 1 0 0) translate(0 -195.8475)" x="-0.702092604" y="195.8475">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Инв. № дубл.</tspan>
+    </text>
+    <text data-fit-box="8 207 13 232" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 10.5 219.5) translate(0 221.32125) matrix(1 0 -0.267949192431 1 0 0) translate(0 -221.32125)" x="-1.11232701" y="221.32125">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Взам. инв. №</tspan>
+    </text>
+    <text data-fit-box="8 232 13 267" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 10.5 249.5) translate(0 251.32125) matrix(1 0 -0.267949192431 1 0 0) translate(0 -251.32125)" x="-1.19618649" y="251.32125">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Подп. и дата</tspan>
+    </text>
+    <text data-fit-box="8 267 13 292" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 10.5 279.5) translate(0 281.34625) matrix(1 0 -0.267949192431 1 0 0) translate(0 -281.34625)" x="-0.702092604" y="281.34625">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Инв. № подл.</tspan>
+    </text>
+    <text data-fit-box="155 292 204 297" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 295.392857) matrix(1 0 -0.267949192431 1 0 0) translate(0 -295.392857)" x="171.40265" y="295.392857">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Формат  A4</tspan>
+    </text>
+    <text data-fit-box="85 292 135 297" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 295.39375) matrix(1 0 -0.267949192431 1 0 0) translate(0 -295.39375)" x="103.242903" y="295.39375">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Копировал</tspan>
+    </text>
+    <text data-fit-box="37 267 75 272" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Reviewer" text-anchor="start" transform="translate(0 270.392857) matrix(1 0 -0.267949192431 1 0 0) translate(0 -270.392857)" x="37.2525603" y="270.392857">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Гавриченко</tspan>
+    </text>
+    <text data-fit-box="75 267 85 272" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="2.633142857" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="ReviewerDate" text-anchor="start" transform="translate(0 270.400643) matrix(1 0 -0.267949192431 1 0 0) translate(0 -270.400643)" x="76.1854932" y="270.400643">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">08.12.26</tspan>
+    </text>
+   </g>
+  </g>
+  <g fill="none" fill-rule="evenodd" id="DrawingContent" stroke="black" stroke-linecap="square" stroke-linejoin="bevel" stroke-width="1">
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-115.566,250 L-130,225 L-130,150 L-114.497,150 L-113.785,159.119 L-111.548,176.441 L-108.397,194.08 L-104.313,212.145 L-99.2698,230.747 L-93.2371,250 L-115.566,250 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-114.497,150 L-130,150 L-130,3.37004e-12 L-93.2371,-3.69201e-14 L-93.2371,-1.33227e-14 L-99.2698,19.2532 L-104.313,37.8548 L-108.397,55.9195 L-111.548,73.5586 L-113.785,90.8808 L-115.122,107.993 L-115.566,125 L-115.122,142.007 L-114.497,150 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M93.2371,250 L-93.2371,250 L-99.2698,230.747 L-104.313,212.145 L-108.397,194.08 L-111.548,176.441 L-113.785,159.119 L-114.497,150 L114.497,150 L113.785,159.119 L111.548,176.441 L108.397,194.08 L104.313,212.145 L99.2698,230.747 L93.2371,250 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-93.2371,-3.69201e-14 L-130,3.37004e-12 L-130,-150 L-114.497,-150 L-115.122,-142.007 L-115.566,-125 L-115.122,-107.993 L-113.785,-90.8808 L-111.548,-73.5586 L-108.397,-55.9195 L-104.313,-37.8548 L-99.2698,-19.2532 L-93.2371,-6.66134e-14 " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M114.497,150 L-114.497,150 L-115.122,142.007 L-115.566,125 L-115.122,107.993 L-113.785,90.8808 L-111.548,73.5586 L-108.397,55.9195 L-104.313,37.8548 L-99.2698,19.2532 L-93.2371,-1.33227e-14 L-93.2371,-3.69201e-14 L93.2371,-2.50777e-14 L93.2371,4.44089e-15 L99.2698,19.2532 L104.313,37.8548 L108.397,55.9195 L111.548,73.5586 L113.785,90.8808 L115.122,107.993 L115.566,125 L115.122,142.007 L114.497,150 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M115.566,250 L93.2371,250 L99.2698,230.747 L104.313,212.145 L108.397,194.08 L111.548,176.441 L113.785,159.119 L114.497,150 L130,150 L130,225 L115.566,250 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-114.497,-150 L-130,-150 L-130,-225 L-115.566,-250 L-93.2371,-250 L-99.2698,-230.747 L-104.313,-212.145 L-108.397,-194.08 L-111.548,-176.441 L-113.785,-159.119 L-114.497,-150 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M93.2371,-2.50777e-14 L-93.2371,-3.69201e-14 L-93.2371,-6.66134e-14 L-99.2698,-19.2532 L-104.313,-37.8548 L-108.397,-55.9195 L-111.548,-73.5586 L-113.785,-90.8808 L-115.122,-107.993 L-115.566,-125 L-115.122,-142.007 L-114.497,-150 L114.497,-150 L115.122,-142.007 L115.566,-125 L115.122,-107.993 L113.785,-90.8808 L111.548,-73.5586 L108.397,-55.9195 L104.313,-37.8548 L99.2698,-19.2532 L93.2371,-4.88498e-14 " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M130,150 L114.497,150 L115.122,142.007 L115.566,125 L115.122,107.993 L113.785,90.8808 L111.548,73.5586 L108.397,55.9195 L104.313,37.8548 L99.2698,19.2532 L93.2371,4.44089e-15 L93.2371,-2.50777e-14 L130,3.37004e-12 L130,150 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M114.497,-150 L-114.497,-150 L-113.785,-159.119 L-111.548,-176.441 L-108.397,-194.08 L-104.313,-212.145 L-99.2698,-230.747 L-93.2371,-250 L93.2371,-250 L99.2698,-230.747 L104.313,-212.145 L108.397,-194.08 L111.548,-176.441 L113.785,-159.119 L114.497,-150 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M130,3.37004e-12 L93.2371,-2.50777e-14 L93.2371,-4.88498e-14 L99.2698,-19.2532 L104.313,-37.8548 L108.397,-55.9195 L111.548,-73.5586 L113.785,-90.8808 L115.122,-107.993 L115.566,-125 L115.122,-142.007 L114.497,-150 L130,-150 L130,3.37004e-12 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M130,-150 L114.497,-150 L113.785,-159.119 L111.548,-176.441 L108.397,-194.08 L104.313,-212.145 L99.2698,-230.747 L93.2371,-250 L115.566,-250 L130,-225 L130,-150 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-130,225 L-115.566,250 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-130,-225 L-130,225 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-115.566,250 L-93.2371,250 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-93.2371,-250 L-115.566,-250 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-93.2371,-250 L-99.2698,-230.747 L-104.313,-212.145 L-108.397,-194.08 L-111.548,-176.441 L-113.785,-159.119 L-115.122,-142.007 L-115.566,-125 L-115.122,-107.993 L-113.785,-90.8808 L-111.548,-73.5586 L-108.397,-55.9195 L-104.313,-37.8548 L-99.2698,-19.2532 L-93.2371,-6.66134e-14 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-93.2371,-1.33227e-14 L-99.2698,19.2532 L-104.313,37.8548 L-108.397,55.9195 L-111.548,73.5586 L-113.785,90.8808 L-115.122,107.993 L-115.566,125 L-115.122,142.007 L-113.785,159.119 L-111.548,176.441 L-108.397,194.08 L-104.313,212.145 L-99.2698,230.747 L-93.2371,250 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M115.566,250 L130,225 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M115.566,250 L93.2371,250 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M93.2371,250 L99.2698,230.747 L104.313,212.145 L108.397,194.08 L111.548,176.441 L113.785,159.119 L115.122,142.007 L115.566,125 L115.122,107.993 L113.785,90.8808 L111.548,73.5586 L108.397,55.9195 L104.313,37.8548 L99.2698,19.2532 L93.2371,4.44089e-15 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M93.2371,-4.88498e-14 L99.2698,-19.2532 L104.313,-37.8548 L108.397,-55.9195 L111.548,-73.5586 L113.785,-90.8808 L115.122,-107.993 L115.566,-125 L115.122,-142.007 L113.785,-159.119 L111.548,-176.441 L108.397,-194.08 L104.313,-212.145 L99.2698,-230.747 L93.2371,-250 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M93.2371,-250 L115.566,-250 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M130,-225 L130,225 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-93.2371,250 L93.2371,250 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-93.2371,-250 L93.2371,-250 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-93.2371,-3.08243e-14 L93.2371,-3.08243e-14 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-130,-225 L-115.566,-250 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M130,-225 L115.566,-250 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-93.2371,250 L-99.2698,230.747 L-104.313,212.145 L-108.397,194.08 L-111.548,176.441 L-113.785,159.119 L-115.122,142.007 L-115.566,125 L-115.122,107.993 L-113.785,90.8808 L-111.548,73.5586 L-108.397,55.9195 L-104.313,37.8548 L-99.2698,19.2532 L-93.2371,3.9968e-14 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-93.2371,3.98807e-14 L93.2371,3.98807e-14 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M93.2371,7.54952e-14 L99.2698,19.2532 L104.313,37.8548 L108.397,55.9195 L111.548,73.5586 L113.785,90.8808 L115.122,107.993 L115.566,125 L115.122,142.007 L113.785,159.119 L111.548,176.441 L108.397,194.08 L104.313,212.145 L99.2698,230.747 L93.2371,250 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-93.2371,250 L93.2371,250 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-130,225 L-130,-225 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-93.2371,-1.33227e-14 L-99.2698,-19.2532 L-104.313,-37.8548 L-108.397,-55.9195 L-111.548,-73.5586 L-113.785,-90.8808 L-115.122,-107.993 L-115.566,-125 L-115.122,-142.007 L-113.785,-159.119 L-111.548,-176.441 L-108.397,-194.08 L-104.313,-212.145 L-99.2698,-230.747 L-93.2371,-250 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-93.2371,-250 L93.2371,-250 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M93.2371,-250 L99.2698,-230.747 L104.313,-212.145 L108.397,-194.08 L111.548,-176.441 L113.785,-159.119 L115.122,-142.007 L115.566,-125 L115.122,-107.993 L113.785,-90.8808 L111.548,-73.5586 L108.397,-55.9195 L104.313,-37.8548 L99.2698,-19.2532 L93.2371,5.77316e-14 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M130,225 L130,-225 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-130,168.75 L-130,-168.75 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M130,168.75 L130,-168.75 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-85,123.75 L-85,-123.75 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-130,168.75 L-85,123.75 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M85,123.75 L130,168.75 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M85,123.75 L85,-123.75 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-85,123.75 L85,123.75 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-85,-123.75 L-130,-168.75 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M85,-123.75 L130,-168.75 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-dasharray="30,7.5" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-85,-123.75 L85,-123.75 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#000000" stroke-dasharray="60,30,30,30" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-230,2.22045e-14 L230,2.22045e-14 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-130,-150 L130,-150 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-130,150 L130,150 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,757.688,1451.5)">
+    <text fill="#212529" fill-opacity="1" font-family="GOST Type AU" font-size="58.88" font-style="normal" font-weight="normal" stroke="none" x="4" xml:space="preserve" y="54.7188" font-synthesis="none" transform="translate(0 54.7188) matrix(1 0 -0.267949192431 1 0 0) translate(0 -54.7188)">5,2</text>
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#000000" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="5" transform="matrix(1,0,0,1,790,1130)">
+    <rect height="0" width="0" x="0" y="0" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,790,1130)">
+    <path d="M-130,392.5 L130,392.5 M130,225 L130,412.5 M-130,225 L-130,412.5 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="#212529" fill-opacity="1" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,920,1522.5)">
+    <path d="M0,0 L-35,-5.83333 L-35,5.83333 L0,0 Z " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="#212529" fill-opacity="1" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,660,1522.5)">
+    <path d="M0,0 L35,5.83333 L35,-5.83333 L0,0 Z " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M250,-5.28206e-14 L250,144.338 L1.33227e-14,288.675 L-4.01767e-12,225 L-4.01078e-12,225 C124.264,225 225,124.264 225,-2.498e-14 L225,-2.22045e-14 L250,-5.28206e-14 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M-4.01767e-12,225 L1.33227e-14,288.675 L-250,144.338 L-250,-3.36595e-12 L-225,3.28894e-12 L-225,5.35009e-15 C-225,124.264 -124.264,225 -4.00801e-12,225 " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M250,-144.338 L250,-5.28206e-14 L225,-2.22045e-14 L225,-7.73136e-14 C225,-124.264 124.264,-225 -4.00801e-12,-225 L-3.99526e-12,-225 L-3.9968e-14,-288.675 L250,-144.338 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M-6.57707e-13,150 L-4.01767e-12,225 L-4.01078e-12,225 C-124.264,225 -225,124.264 -225,-9.91547e-15 L-225,3.28894e-12 L-150,-3.16222e-12 L-150,-4.05742e-14 C-150,82.8427 -82.8427,150 -6.77035e-13,150 " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M225,-2.22045e-14 C225,124.264 124.264,225 -3.99552e-12,225 L-4.01767e-12,225 L-6.57707e-13,150 L2.78753e-12,123.75 L2.77758e-12,123.75 C68.3452,123.75 123.75,68.3452 123.75,-2.06085e-14 L123.75,-2.22045e-14 L225,-2.22045e-14 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M-4.01593e-12,-225 C124.264,-225 225,-124.264 225,-9.99201e-14 L225,-2.22045e-14 L123.75,-2.22045e-14 L123.75,-5.25145e-14 C123.75,-68.3452 68.3452,-123.75 2.64547e-12,-123.75 L2.70368e-12,-123.75 L1.49229e-12,-150 L-3.99526e-12,-225 " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M-225,3.28894e-12 L-250,-3.36595e-12 L-250,-144.338 L-3.9968e-14,-288.675 L-3.99526e-12,-225 L-4.01593e-12,-225 C-124.264,-225 -225,-124.264 -225,-7.75146e-14 " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M-150,-3.16222e-12 L-225,3.28894e-12 L-225,5.35009e-15 C-225,-124.264 -124.264,-225 -4.01315e-12,-225 L-3.99526e-12,-225 L1.49229e-12,-150 L1.49688e-12,-150 C-82.8427,-150 -150,-82.8427 -150,-5.16764e-14 " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M2.78753e-12,123.75 L-6.57707e-13,150 L-6.71484e-13,150 C-82.8427,150 -150,82.8427 -150,1.71636e-15 L-150,-3.16222e-12 L-123.75,3.31021e-12 L-123.75,-7.04946e-15 C-123.75,68.3452 -68.3452,123.75 2.78973e-12,123.75 " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M1.11022e-14,-1.11022e-14 L123.75,-2.22045e-14 C123.75,68.3452 68.3452,123.75 2.78286e-12,123.75 L2.78753e-12,123.75 L1.11022e-14,-1.11022e-14 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M2.63736e-12,-123.75 C68.3452,-123.75 123.75,-68.3452 123.75,-5.4956e-14 L123.75,-2.22045e-14 L1.11022e-14,-1.11022e-14 L2.70368e-12,-123.75 " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#f1f3f5" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M-123.75,3.31021e-12 L-150,-3.16222e-12 L-150,-4.05742e-14 C-150,-82.8427 -82.8427,-150 1.49966e-12,-150 L1.49229e-12,-150 L2.70368e-12,-123.75 L2.63736e-12,-123.75 C-68.3452,-123.75 -123.75,-68.3452 -123.75,-4.2633e-14 " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M1.11022e-14,-1.11022e-14 L2.78753e-12,123.75 L2.77758e-12,123.75 C-68.3452,123.75 -123.75,68.3452 -123.75,1.41599e-15 L-123.75,3.31021e-12 L1.11022e-14,-1.11022e-14 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="none" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M-123.75,-7.04946e-15 C-123.75,-68.3452 -68.3452,-123.75 2.63577e-12,-123.75 L2.70368e-12,-123.75 L1.11022e-14,-1.11022e-14 L-123.75,3.31021e-12 " fill-rule="evenodd" vector-effect="non-scaling-stroke" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M250,144.338 L3.9968e-14,288.675 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M225,-2.84217e-14 C225,124.264 124.264,225 2.84217e-14,225 C-124.264,225 -225,124.264 -225,-2.84217e-14 C-225,-124.264 -124.264,-225 2.84217e-14,-225 C124.264,-225 225,-124.264 225,-2.84217e-14 Z " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M250,-2.22045e-14 L250,144.338 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M-1.33227e-14,288.675 L-250,144.338 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M-250,144.338 L-250,-144.338 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M-250,-144.338 L-6.66134e-14,-288.675 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M-1.33227e-14,-288.675 L250,-144.338 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M250,-144.338 L250,-8.34368e-14 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="6" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M123.75,-1.42109e-14 C123.75,68.3452 68.3452,123.75 1.42109e-14,123.75 C-68.3452,123.75 -123.75,68.3452 -123.75,-1.42109e-14 C-123.75,-68.3452 -68.3452,-123.75 1.42109e-14,-123.75 C68.3452,-123.75 123.75,-68.3452 123.75,-1.42109e-14 Z " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#000000" stroke-dasharray="60,30,30,30" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M-363.675,-2.22045e-14 L363.675,-2.22045e-14 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#000000" stroke-dasharray="60,30,30,30" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M2.22045e-14,-363.675 L2.22045e-14,363.675 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M135.946,-63.3927 C100.935,-138.474 11.6883,-170.957 -63.3927,-135.946 C-138.474,-100.935 -170.957,-11.6883 -135.946,63.3927 C-100.935,138.474 -11.6883,170.957 63.3927,135.946 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1554.77,1424.5)">
+    <text fill="#212529" fill-opacity="1" font-family="GOST Type AU" font-size="58.88" font-style="normal" font-weight="normal" stroke="none" x="4" xml:space="preserve" y="54.7188" font-synthesis="none" transform="translate(0 54.7188) matrix(1 0 -0.267949192431 1 0 0) translate(0 -54.7188)">10</text>
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#000000" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="1" stroke-width="5" transform="matrix(1,0,0,1,1580,1130)">
+    <rect height="0" width="0" x="0" y="0" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,1580,1130)">
+    <path d="M-250,359.5 L250,359.5 M250,-144.338 L250,379.5 M-250,-144.338 L-250,379.5 " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="#212529" fill-opacity="1" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,1830,1489.5)">
+    <path d="M0,0 L-35,-5.83333 L-35,5.83333 L0,0 Z " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="#212529" fill-opacity="1" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.5" transform="matrix(1,0,0,1,1330,1489.5)">
+    <path d="M0,0 L35,5.83333 L35,-5.83333 L0,0 Z " fill-rule="evenodd" vector-effect="none" />
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,636.063,1794)">
+    <text fill="#212529" fill-opacity="1" font-family="GOST Type AU" font-size="51.2" font-style="normal" font-weight="normal" stroke="none" x="4" xml:space="preserve" y="48.5938" font-synthesis="none" transform="translate(0 48.5938) matrix(1 0 -0.267949192431 1 0 0) translate(0 -48.5938)">Исполнение 1. Резьба М6–6</text>
+    <text fill="#212529" fill-opacity="1" font-family="GOST Type AU" font-size="51.2" font-style="normal" font-weight="normal" stroke="none" x="485.813" xml:space="preserve" y="48.5938" font-synthesis="none" transform="translate(0 48.5938) matrix(1 0 -0.267949192431 1 0 0) translate(0 -48.5938)">H, </text>
+    <text fill="#212529" fill-opacity="1" font-family="GOST Type AU" font-size="51.2" font-style="normal" font-weight="normal" stroke="none" x="530.625" xml:space="preserve" y="48.5938" font-synthesis="none" transform="translate(0 48.5938) matrix(1 0 -0.267949192431 1 0 0) translate(0 -48.5938)">шаг 1, сквозная.</text>
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,636.063,1794)">
+    <text fill="#212529" fill-opacity="1" font-family="GOST Type AU" font-size="51.2" font-style="normal" font-weight="normal" stroke="none" x="4" xml:space="preserve" y="104.594" font-synthesis="none" transform="translate(0 104.594) matrix(1 0 -0.267949192431 1 0 0) translate(0 -104.594)">Размер </text>
+    <text fill="#212529" fill-opacity="1" font-family="GOST Type AU" font-size="51.2" font-style="normal" font-weight="normal" stroke="none" x="142.188" xml:space="preserve" y="104.594" font-synthesis="none" transform="translate(0 104.594) matrix(1 0 -0.267949192431 1 0 0) translate(0 -104.594)">e </text>
+    <text fill="#212529" fill-opacity="1" font-family="GOST Type AU" font-size="51.2" font-style="normal" font-weight="normal" stroke="none" x="177.047" xml:space="preserve" y="104.594" font-synthesis="none" transform="translate(0 104.594) matrix(1 0 -0.267949192431 1 0 0) translate(0 -104.594)">не менее 10,9. Опорный диаметр не менее 9.</text>
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,636.063,1794)">
+    <text fill="#212529" fill-opacity="1" font-family="GOST Type AU" font-size="51.2" font-style="normal" font-weight="normal" stroke="none" x="4" xml:space="preserve" y="160.594" font-synthesis="none" transform="translate(0 160.594) matrix(1 0 -0.267949192431 1 0 0) translate(0 -160.594)">Наружные фаски 30°. Входы резьбы ⌀6,75 × 90°.</text>
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#212529" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,636.063,1794)">
+    <text fill="#212529" fill-opacity="1" font-family="GOST Type AU" font-size="51.2" font-style="normal" font-weight="normal" stroke="none" x="4" xml:space="preserve" y="216.594" font-synthesis="none" transform="translate(0 216.594) matrix(1 0 -0.267949192431 1 0 0) translate(0 -216.594)">Гайка М6-6</text>
+    <text fill="#212529" fill-opacity="1" font-family="GOST Type AU" font-size="51.2" font-style="normal" font-weight="normal" stroke="none" x="210.672" xml:space="preserve" y="216.594" font-synthesis="none" transform="translate(0 216.594) matrix(1 0 -0.267949192431 1 0 0) translate(0 -216.594)">H.5 </text>
+    <text fill="#212529" fill-opacity="1" font-family="GOST Type AU" font-size="51.2" font-style="normal" font-weight="normal" stroke="none" x="275.406" xml:space="preserve" y="216.594" font-synthesis="none" transform="translate(0 216.594) matrix(1 0 -0.267949192431 1 0 0) translate(0 -216.594)">ГОСТ 5915-70</text>
+   </g>
+   <g fill="none" font-family="GOST Type AU" font-size="31.75" font-style="normal" font-weight="normal" stroke="#000000" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,636.063,1794)">
+    <text fill="#000000" fill-opacity="1" font-family="GOST Type AU" font-size="36.57142857" font-style="normal" font-weight="normal" stroke="none" x="516.922" xml:space="preserve" y="216.594" font-synthesis="none" transform="translate(0 216.594) matrix(1 0 -0.267949192431 1 0 0) translate(0 -216.594)" />
+   </g>
+  </g>
+ </g>
+</svg>

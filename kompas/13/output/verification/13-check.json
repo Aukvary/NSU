@@ -1,0 +1,126 @@
+{
+  "center": 97.5,
+  "ratio": 1.6,
+  "pitch": 9.42477796076938,
+  "base_pitch": 8.856394302280648,
+  "nominal_thickness": 4.71238898038469,
+  "working_thickness": 4.67238898038469,
+  "radial_clearance": 0.75,
+  "contact_length": 14.724574137459129,
+  "contact_ratio": 1.6625924315121494,
+  "undercut_limit": 17.09726434082606,
+  "involute_contact_reserve": [
+    1.1832647732741712,
+    1.6344200581180797
+  ],
+  "full_repeat": [
+    8,
+    5
+  ],
+  "gears": [
+    {
+      "teeth": 25,
+      "reference": 75.0,
+      "tip": 81.0,
+      "root": 67.5,
+      "base": 70.47694655894313,
+      "tip_pressure": 29.531393108508983,
+      "root_involute_defined": false
+    },
+    {
+      "teeth": 40,
+      "reference": 120.0,
+      "tip": 126.0,
+      "root": 112.5,
+      "base": 112.76311449430901,
+      "tip_pressure": 26.49858855496128,
+      "root_involute_defined": false
+    }
+  ],
+  "mass_kg": 3.4566166948925496,
+  "components": [
+    {
+      "position": 1,
+      "name": "Шестерня",
+      "material": "Сталь 40Х ГОСТ 4543-2016",
+      "density": 7820,
+      "volume": 110726.64920336366,
+      "mass": 0.8658823967703039,
+      "quantity": 1
+    },
+    {
+      "position": 2,
+      "name": "Колесо зубчатое",
+      "material": "Сталь 40Х ГОСТ 4543-2016",
+      "density": 7820,
+      "volume": 292125.3899763644,
+      "mass": 2.2844205496151697,
+      "quantity": 1
+    },
+    {
+      "position": 3,
+      "name": "Вал шестерни. Фрагмент",
+      "material": "Сталь 45 ГОСТ 1050-2013",
+      "density": 7850,
+      "volume": 15258.749495672073,
+      "mass": 0.11978118354102578,
+      "quantity": 1
+    },
+    {
+      "position": 4,
+      "name": "Вал колеса зубчатого. Фрагмент",
+      "material": "Сталь 45 ГОСТ 1050-2013",
+      "density": 7850,
+      "volume": 21242.487264370007,
+      "mass": 0.16675352502530458,
+      "quantity": 1
+    },
+    {
+      "position": 7,
+      "name": "Шпонка колеса",
+      "material": "Сталь для шпонок ГОСТ 8787-68",
+      "density": 7850,
+      "volume": 1561.5920000000012,
+      "mass": 0.012258497200000011,
+      "quantity": 1
+    },
+    {
+      "position": 8,
+      "name": "Шпонка шестерни",
+      "material": "Сталь для шпонок ГОСТ 8787-68",
+      "density": 7850,
+      "volume": 958.0309223879929,
+      "mass": 0.007520542740745744,
+      "quantity": 1
+    }
+  ],
+  "common_volumes_mm3": {
+    "1-2": 0.0,
+    "1-3": 0.0,
+    "1-4": 0.0,
+    "1-7": 0.0,
+    "1-8": 0.0,
+    "2-3": 0.0,
+    "2-4": 0.0,
+    "2-7": 0.0,
+    "2-8": 0.0,
+    "3-4": 0.0,
+    "3-7": 0.0,
+    "3-8": 0.0,
+    "4-7": 0.0,
+    "4-8": 0.0,
+    "7-8": 0.0
+  },
+  "mesh_common_volumes_mm3": {
+    "0.125": 0.0,
+    "0.25": 0.0,
+    "0.5": 0.0,
+    "0.75": 0.0,
+    "0.875": 0.0
+  },
+  "dense_mesh": {
+    "phase_samples": 121,
+    "transverse_scanlines": 240,
+    "maximum_sampled_overlap_mm": 0.0
+  }
+}

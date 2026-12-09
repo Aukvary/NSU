@@ -1,0 +1,38 @@
+{
+  "13-part-01.FCStd": {
+    "volume_mm3": 110726.64920336369,
+    "mass_kg": 0.8658823967703039,
+    "tip_arc_count": 25,
+    "root_arc_count": 25,
+    "root_and_flank_interpolation_error_mm": [
+      4.2322011489711125e-06,
+      3.2311136052204546e-07
+    ]
+  },
+  "13-part-02.FCStd": {
+    "volume_mm3": 292125.3899763642,
+    "mass_kg": 2.2844205496151684,
+    "tip_arc_count": 40,
+    "root_arc_count": 40,
+    "root_and_flank_interpolation_error_mm": [
+      1.6701542764844896e-06,
+      5.49739260666768e-08
+    ]
+  },
+  "13-part-03.FCStd": {
+    "volume_mm3": 15258.74949567207,
+    "mass_kg": 0.1197811835410258
+  },
+  "13-part-04.FCStd": {
+    "volume_mm3": 21242.487264370007,
+    "mass_kg": 0.1667535250253046
+  },
+  "13-part-07.FCStd": {
+    "volume_mm3": 1561.592000000001,
+    "mass_kg": 0.0122584972
+  },
+  "13-part-08.FCStd": {
+    "volume_mm3": 958.0309223879932,
+    "mass_kg": 0.0075205427407457
+  }
+}

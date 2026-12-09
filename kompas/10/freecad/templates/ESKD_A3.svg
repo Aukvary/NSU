@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:freecad="http://www.freecadweb.org/wiki/index.php?title=Svg_Namespace" width="420mm" height="297mm" viewBox="0 0 420 297">
+<path d="M20 5H415V292H20Z M230 237H415V292H230Z M237 237V262 M247 237V262 M270 237V262 M285 237V262 M295 237V292 M365 252V292 M380 252V272 M397 252V272 M230 257H295 M230 262H295 M295 252H415 M365 257H415 M365 272H415 M295 277H415 M20 5H90V19H20Z M8 5H20V125H8Z M8 147H20V292H8Z" stroke="#111" stroke-width="0.5" fill="none" />
+<path d="M380 272V277 M370 257V272 M375 257V272 M230 242H295 M230 247H295 M230 252H295 M230 267H295 M230 272H295 M230 277H295 M230 282H295 M230 287H295 M285 262V292 M247 262V292 M13 5V125 M8 65H20 M13 147V292 M8 182H20 M8 207H20 M8 232H20 M8 267H20" stroke="#111" stroke-width="0.25" fill="none" />
+<g font-family="GOST Type AU" font-style="normal" fill="#111">
+<text x="230.8" y="260.8" font-size="2.5" text-anchor="start" data-cell="230 257 237 262" data-role="revision-header" data-align="start" data-turn="0"><tspan>Изм.</tspan></text>
+<text x="237.5" y="260.8" font-size="2.5" text-anchor="start" data-cell="237 257 247 262" data-role="stamp-header" data-align="start" data-turn="0"><tspan>Лист</tspan></text>
+<text x="248" y="260.8" font-size="2.5" text-anchor="start" data-cell="247 257 270 262" data-role="stamp-header" data-align="start" data-turn="0"><tspan>№ докум.</tspan></text>
+<text x="271" y="260.8" font-size="2.5" text-anchor="start" data-cell="270 257 285 262" data-role="stamp-header" data-align="start" data-turn="0"><tspan>Подп.</tspan></text>
+<text x="286" y="260.8" font-size="2.5" text-anchor="start" data-cell="285 257 295 262" data-role="stamp-header" data-align="start" data-turn="0"><tspan>Дата</tspan></text>
+<text x="230.8" y="265.8" font-size="2.5" text-anchor="start" data-cell="230 262 247 267" data-role="staff-label" data-align="start" data-turn="0"><tspan>Разраб.</tspan></text>
+<text x="230.8" y="270.8" font-size="2.5" text-anchor="start" data-cell="230 267 247 272" data-role="staff-label" data-align="start" data-turn="0"><tspan>Пров.</tspan></text>
+<text x="230.8" y="275.8" font-size="2.5" text-anchor="start" data-cell="230 272 247 277" data-role="staff-label" data-align="start" data-turn="0"><tspan>Т.контр.</tspan></text>
+<text x="230.8" y="285.8" font-size="2.5" text-anchor="start" data-cell="230 282 247 287" data-role="staff-label" data-align="start" data-turn="0"><tspan>Н.контр.</tspan></text>
+<text x="230.8" y="290.8" font-size="2.5" text-anchor="start" data-cell="230 287 247 292" data-role="staff-label" data-align="start" data-turn="0"><tspan>Утв.</tspan></text>
+<text x="366" y="255.8" font-size="2.5" text-anchor="start" data-cell="365 252 380 257" data-role="stamp-header" data-align="start" data-turn="0"><tspan>Лит.</tspan></text>
+<text x="381" y="255.8" font-size="2.5" text-anchor="start" data-cell="380 252 397 257" data-role="stamp-header" data-align="start" data-turn="0"><tspan>Масса</tspan></text>
+<text x="398" y="255.8" font-size="2.5" text-anchor="start" data-cell="397 252 415 257" data-role="stamp-header" data-align="start" data-turn="0"><tspan>Масштаб</tspan></text>
+<text x="366" y="275.8" font-size="2.5" text-anchor="start" data-cell="365 272 374 277" data-role="staff-label" data-align="start" data-turn="0"><tspan>Лист</tspan></text>
+<text x="381" y="275.8" font-size="2.5" text-anchor="start" data-cell="380 272 397 277" data-role="staff-label" data-align="start" data-turn="0"><tspan>Листов</tspan></text>
+<text x="355" y="247.8" font-size="6" text-anchor="middle" freecad:editable="Designation" data-cell="295 237 415 252" data-role="designation" data-align="middle" data-turn="0"><tspan>Designation</tspan></text>
+<text x="296.5" y="262.5" font-size="5" text-anchor="start" freecad:editable="Title" data-cell="295 252 365 277" data-role="drawing-title" data-align="start" data-turn="0"><tspan>Title</tspan></text>
+<text x="296.5" y="270" font-size="4" text-anchor="start" freecad:editable="Subtitle" data-cell="295 264.5 365 277" data-role="drawing-title" data-align="start" data-turn="0"><tspan>Subtitle</tspan></text>
+<text x="330" y="287.5" font-size="4" text-anchor="middle" freecad:editable="Material" data-cell="295 277 365 292" data-role="material" data-align="middle" data-turn="0"><tspan>Material</tspan></text>
+<text x="373" y="287" font-size="4" text-anchor="start" freecad:editable="Organization" data-cell="365 277 415 292" data-role="organization" data-align="middle" data-turn="0"><tspan>Organization</tspan></text>
+<text x="248" y="265.8" font-size="2.8" text-anchor="start" freecad:editable="Author" data-cell="247 262 285 267" data-role="staff" data-align="start" data-turn="0"><tspan>Author</tspan></text>
+<text x="286" y="265.8" font-size="2.5" text-anchor="start" freecad:editable="Date" data-cell="285 262 295 267" data-role="date" data-align="middle" data-turn="0"><tspan>Date</tspan></text>
+<text x="389" y="266" font-size="3.5" text-anchor="middle" freecad:editable="Mass" data-cell="380 257 397 272" data-role="mass" data-align="middle" data-turn="0"><tspan>Mass</tspan></text>
+<text x="406" y="266" font-size="4" text-anchor="middle" freecad:editable="Scale" data-cell="397 257 415 272" data-role="scale" data-align="middle" data-turn="0"><tspan>Scale</tspan></text>
+<text x="377" y="275.8" font-size="2.5" text-anchor="end" freecad:editable="Sheet" data-cell="374 272 379.5 277" data-role="page-count" data-align="end" data-turn="0"><tspan>Sheet</tspan></text>
+<text x="412" y="275.8" font-size="2.5" text-anchor="end" freecad:editable="Sheets" data-cell="400 272 415 277" data-role="page-count" data-align="end" data-turn="0"><tspan>Sheets</tspan></text>
+<text x="55" y="13.5" font-size="4.5" text-anchor="middle" transform="rotate(180 55 13.5)" freecad:editable="DesignationRotated" data-cell="20 5 90 19" data-role="reverse-designation" data-align="middle" data-turn="180"><tspan>DesignationRotated</tspan></text>
+<text x="11.5" y="35.0" font-size="2.5" text-anchor="middle" transform="rotate(-90 11.5 35.0)" data-cell="8 5 13 65" data-role="side-register" data-align="middle" data-turn="-90"><tspan>Перв. примен.</tspan></text>
+<text x="11.5" y="95.0" font-size="2.5" text-anchor="middle" transform="rotate(-90 11.5 95.0)" data-cell="8 65 13 125" data-role="side-register" data-align="middle" data-turn="-90"><tspan>Справ. №</tspan></text>
+<text x="11.5" y="164.5" font-size="2.5" text-anchor="middle" transform="rotate(-90 11.5 164.5)" data-cell="8 147 13 182" data-role="side-register" data-align="middle" data-turn="-90"><tspan>Подп. и дата</tspan></text>
+<text x="11.5" y="194.5" font-size="2.5" text-anchor="middle" transform="rotate(-90 11.5 194.5)" data-cell="8 182 13 207" data-role="side-register" data-align="middle" data-turn="-90"><tspan>Инв. № дубл.</tspan></text>
+<text x="11.5" y="219.5" font-size="2.5" text-anchor="middle" transform="rotate(-90 11.5 219.5)" data-cell="8 207 13 232" data-role="side-register" data-align="middle" data-turn="-90"><tspan>Взам. инв. №</tspan></text>
+<text x="11.5" y="249.5" font-size="2.5" text-anchor="middle" transform="rotate(-90 11.5 249.5)" data-cell="8 232 13 267" data-role="side-register" data-align="middle" data-turn="-90"><tspan>Подп. и дата</tspan></text>
+<text x="11.5" y="279.5" font-size="2.5" text-anchor="middle" transform="rotate(-90 11.5 279.5)" data-cell="8 267 13 292" data-role="side-register" data-align="middle" data-turn="-90"><tspan>Инв. № подл.</tspan></text>
+<text x="376" y="295.9" font-size="2.5" text-anchor="start" data-cell="365 292 414 297" data-role="footer" data-align="middle" data-turn="0"><tspan>Формат  A3</tspan></text>
+<text x="305" y="295.9" font-size="2.5" text-anchor="start" data-cell="295 292 345 297" data-role="footer" data-align="middle" data-turn="0"><tspan>Копировал</tspan></text>
+<text x="248" y="270.8" font-size="2.8" text-anchor="start" freecad:editable="Reviewer" data-cell="247 267 285 272" data-role="staff" data-align="start" data-turn="0"><tspan>Reviewer</tspan></text>
+<text x="286" y="270.8" font-size="2.5" text-anchor="start" freecad:editable="ReviewerDate" data-cell="285 267 295 272" data-role="date" data-align="middle" data-turn="0"><tspan>ReviewerDate</tspan></text>
+</g>
+</svg>

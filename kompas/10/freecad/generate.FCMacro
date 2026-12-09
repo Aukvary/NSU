@@ -1,0 +1,46 @@
+import os
+import sys
+import traceback
+
+import FreeCAD as App
+from pathlib import Path
+
+from PySide import QtCore, QtWidgets
+
+sys.path.insert(0, os.environ["KOMPAS_SOURCE"])
+from drawing_style import export, register_font
+from plates import build as build_plate
+
+
+def main():
+    register_font()
+    output = Path(os.environ["KOMPAS_OUTPUT"])
+    targets = os.environ["KOMPAS_TARGETS"].split()
+    for target in targets:
+        if target in ("upper", "lower"):
+            doc, page, part, name = build_plate(lower=target == "lower")
+        elif target == "assembly":
+            from assembly import build
+            models = output if (output / "bolt-A4.FCStd").is_file() else Path(os.environ["KOMPAS_MODELS"])
+            doc, page, name = build(models, output)
+            export(doc, page, output, name)
+            continue
+        else:
+            from fasteners import build
+            doc, page, part, name = build(target)
+        shape = part.Shape
+        if not shape.isValid() or len(shape.Solids) != 1 or shape.Volume <= 0:
+            raise RuntimeError(f"{name}: ожидалось одно корректное твёрдое тело")
+        print(f"{name}: объём {shape.Volume:.3f} мм³")
+        export(doc, page, output, name)
+    (output / ".complete").touch()
+
+
+try:
+    main()
+except Exception:
+    traceback.print_exc()
+    for name in App.listDocuments():
+        App.closeDocument(name)
+finally:
+    QtCore.QTimer.singleShot(0, QtWidgets.QApplication.instance().quit)

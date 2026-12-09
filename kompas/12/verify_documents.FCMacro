@@ -1,0 +1,102 @@
+"""Desktop round trip and STEP checks for the delivery."""
+import json
+import math
+import os
+import sys
+import traceback
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from time import monotonic
+
+import FreeCAD as App
+import Part
+from PySide import QtCore, QtWidgets
+
+source = Path(__file__).resolve().parent
+sys.path[:0] = [str(source),str(source.parent / "10/freecad")]
+import task12_model
+from task12_drawings import DrawingData
+
+root = Path(os.environ["TASK12_VERIFY_ROOT"])
+log_file = Path(os.environ["TASK12_VERIFY_LOG"])
+scratch = TemporaryDirectory(prefix="task12-check-")
+queue = iter((path,reopen) for path in sorted(root.glob("*/*.FCStd")) for reopen in (False,True))
+expected = {"RimWidth":25,"OuterRecess":40,"Hub":20,"Outside":65,"Bore":12,"Drilling":7.1,
+            "RecessDepth":8.25,"RightRecessDepth":8.25,"Chamfers":1,"KeyWidth":4,"KeyDepth":13.8,"HolePitch":30}
+log_file.write_text("",encoding="utf-8")
+
+
+def record(row):
+    with log_file.open("a",encoding="utf-8") as report:
+        report.write(json.dumps(row,ensure_ascii=False)+"\n")
+
+
+def fail():
+    record({"error":traceback.format_exc()})
+    QtWidgets.QApplication.instance().quit()
+
+
+def start():
+    try:
+        try:
+            path,reopen = next(queue)
+        except StopIteration:
+            step = Part.read(str(root/"kompas/12-gear.step"))
+            assert step.isValid() and len(step.Solids)==1
+            assert abs(step.Volume-49180.7398575)<.01, step.Volume
+            record({"complete":True,"step_volume":step.Volume})
+            QtWidgets.QApplication.instance().quit()
+            return
+        saved = Path(scratch.name)/(path.parent.name+"-"+path.name)
+        doc = App.openDocument(str(saved if reopen else path))
+        assert isinstance(doc.Gear.Proxy,task12_model.Gear)
+        page = doc.getObject("Page")
+        if page:
+            assert isinstance(doc.DrawingData.Proxy,DrawingData)
+            page.ViewObject.show()
+        if not page and reopen:
+            doc.Gear.touch()
+        doc.recompute()
+        deadline = monotonic()+24
+        QtCore.QTimer.singleShot(800,lambda:measure(doc,path,reopen,saved,page,deadline))
+    except Exception:
+        fail()
+
+
+def measure(doc,path,reopen,saved,page,deadline):
+    try:
+        values = {item.Name:item.getRawValue() for item in page.Views
+                  if item.TypeId=="TechDraw::DrawViewDimension"} if page else {}
+        checks = expected if page else {}
+        assert values.keys()==checks.keys(), (values,checks)
+        if not all(math.isclose(values[key], value,abs_tol=.001) for key,value in checks.items()):
+            if monotonic()<deadline:
+                QtCore.QTimer.singleShot(500,lambda:measure(doc,path,reopen,saved,page,deadline))
+                return
+            raise RuntimeError(f"{path}: {values}, expected {checks}")
+        shape = doc.Gear.Shape
+        assert shape.isValid() and len(shape.Solids)==1
+        assert abs(shape.Volume-49180.7398575)<.01
+        if not page and reopen:
+            doc.Gear.width += .2
+            doc.recompute(None,True)
+            assert abs(doc.Gear.Shape.BoundBox.ZLength-25.2)<1e-6
+        record({"file":str(path),"reopened":reopen,"dimensions":values})
+        if page:
+            page.ViewObject.hide()
+        QtCore.QTimer.singleShot(500,lambda:close(doc,saved,reopen))
+    except Exception:
+        fail()
+
+
+def close(doc,saved,reopen):
+    try:
+        if not reopen:
+            doc.saveAs(str(saved))
+        App.closeDocument(doc.Name)
+        QtCore.QTimer.singleShot(300,start)
+    except Exception:
+        fail()
+
+
+QtCore.QTimer.singleShot(200,start)

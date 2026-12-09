@@ -1,0 +1,44 @@
+import os
+import sys
+import traceback
+from pathlib import Path
+
+import FreeCAD as App
+from PySide import QtCore, QtWidgets
+
+source = Path(os.environ["KOMPAS_SOURCE"])
+sys.path[:0] = [str(source), str(source.parent / "10/freecad")]
+
+from drawing_style import export, register_font
+from task11_drawings import STANDARDS, assembly, specification
+from task11_parts import plate, plate_shapes, standard_part
+
+
+try:
+    register_font()
+    output = Path(os.environ["KOMPAS_OUTPUT"])
+    templates = output / "templates"
+    templates.mkdir()
+    def builders():
+        target = os.environ.get("KOMPAS_TASK11_TARGET", "complete")
+        if target in ("complete", "assembly"):
+            yield assembly
+        if target != "plates":
+            yield lambda: specification(templates)
+        if target in ("complete", "plates"):
+            for position, shape in enumerate(plate_shapes(), 1):
+                yield lambda: plate(position, shape)
+        if target == "complete":
+            for position in sorted(STANDARDS):
+                yield lambda: standard_part(position)
+
+    for builder in builders():
+        document, page, basename = builder()
+        export(document, page, output, basename)
+    (output / ".complete").touch()
+except Exception:
+    traceback.print_exc()
+    for name in App.listDocuments():
+        App.closeDocument(name)
+finally:
+    QtCore.QTimer.singleShot(0, QtWidgets.QApplication.instance().quit)

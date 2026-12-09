@@ -1,0 +1,34 @@
+import os
+import sys
+import traceback
+from pathlib import Path
+
+import FreeCAD as App
+import Part
+from PySide import QtCore, QtWidgets
+
+source = Path(os.environ["KOMPAS_SOURCE"])
+sys.path[:0] = [str(source), str(source.parent / "10/freecad")]
+
+from drawing_style import export, register_font
+from task12_drawings import build
+from task12_model import gear
+from task12_verification import verify, diagnostic
+
+output = Path(os.environ["KOMPAS_OUTPUT"])
+try:
+    register_font()
+    doc = App.newDocument("Task12")
+    part = gear(doc)
+    verify(part,output)
+    if os.environ["KOMPAS_SCHEME"] == "kompas":
+        doc.saveAs(str(output / "12-gear-model.FCStd"))
+        Part.export([part],str(output / "12-gear.step"))
+        diagnostic(part,output)
+    page = build(doc,part,output)
+    export(doc,page,output,"12-gear-A4")
+    (output / ".complete").touch()
+except Exception:
+    traceback.print_exc()
+finally:
+    QtCore.QTimer.singleShot(0, QtWidgets.QApplication.instance().quit)

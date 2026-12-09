@@ -1,0 +1,54 @@
+{
+  "kompas-1": {
+    "paper_mm": [
+      419.9995833333333,
+      297.0000833333333
+    ],
+    "png_pixels": [
+      4961,
+      3508
+    ],
+    "nominal_dimension_cap_mm": 3.5,
+    "visible_mm": 0.6,
+    "auxiliary_mm": 0.25
+  },
+  "kompas-2": {
+    "paper_mm": [
+      210.0001444444444,
+      297.0000833333333
+    ],
+    "png_pixels": [
+      2481,
+      3508
+    ],
+    "nominal_dimension_cap_mm": 3.5,
+    "visible_mm": 0.6,
+    "auxiliary_mm": 0.25
+  },
+  "monochrome-1": {
+    "paper_mm": [
+      419.9995833333333,
+      297.0000833333333
+    ],
+    "png_pixels": [
+      4961,
+      3508
+    ],
+    "nominal_dimension_cap_mm": 3.5,
+    "visible_mm": 0.6,
+    "auxiliary_mm": 0.25
+  },
+  "monochrome-2": {
+    "paper_mm": [
+      210.0001444444444,
+      297.0000833333333
+    ],
+    "png_pixels": [
+      2481,
+      3508
+    ],
+    "nominal_dimension_cap_mm": 3.5,
+    "visible_mm": 0.6,
+    "auxiliary_mm": 0.25
+  }
+}

@@ -1,0 +1,139 @@
+"""Edit independent temporary drawing copies, then verify saved results."""
+import json
+import math
+import os
+import re
+import sys
+import traceback
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from xml.etree import ElementTree as ET
+
+import FreeCAD as App
+import TechDrawGui
+from PySide import QtCore, QtWidgets
+
+source = Path(__file__).resolve().parent
+sys.path[:0] = [str(source), str(source.parent / "10/freecad")]
+
+from task12_drawings import DrawingData, requirements, table_values
+from task12_math import Geometry
+from task12_model import parameters
+
+original = Path(os.environ["TASK12_ASSOC_DOCUMENT"])
+log = Path(os.environ["TASK12_ASSOC_LOG"])
+scratch = TemporaryDirectory(prefix="task12-association-")
+trials = iter((("width",25.2),("module",2.6),("teeth",25),("bore",12.2),("recess_depth",8.4)))
+log.write_text("",encoding="utf-8")
+
+
+def record(data):
+    with log.open("a",encoding="utf-8") as file:
+        file.write(json.dumps(data,ensure_ascii=False)+"\n")
+
+
+def fail():
+    record({"error":traceback.format_exc()})
+    QtWidgets.QApplication.instance().quit()
+
+
+def start():
+    try:
+        trial = next(trials,None)
+        if trial is None:
+            record({"complete":True})
+            QtWidgets.QApplication.instance().quit()
+            return
+        d = App.openDocument(str(original))
+        assert isinstance(d.DrawingData.Proxy,DrawingData)
+        d.Page.ViewObject.show()
+        param,value = trial
+        old_mass = d.Gear.MassKg
+        setattr(d.Gear,param,value)
+        d.recompute()
+        QtCore.QTimer.singleShot(2200,lambda:check(d,param,value,old_mass))
+    except Exception:
+        fail()
+
+
+def check(d,param,value,old_mass,reopened=False):
+    try:
+        d.recompute()
+        p = parameters(d.Gear)
+        g = Geometry(p)
+        assert getattr(p,param)==value
+        assert d.Gear.Shape.isValid() and len(d.Gear.Shape.Solids)==1
+        assert abs(d.Gear.MassKg-d.Gear.Shape.Volume*p.density*1e-9)<1e-10
+        assert abs(d.Gear.MassKg-old_mass)>1e-5
+        assert abs(d.SectionSource.Shape.BoundBox.ZLength-p.width)<1e-5
+        assert abs(d.EndSource.Shape.BoundBox.XLength-2*g.ra)<1e-5
+        dims = {"RimWidth":p.width,"OuterRecess":p.recess_outside,"Hub":p.recess_inside,
+                "Outside":2*g.ra,"Bore":p.bore,"Drilling":p.hole_diameter,
+                "RecessDepth":p.recess_depth,"RightRecessDepth":p.recess_depth,"Chamfers":p.chamfer,"KeyWidth":p.key_width,
+                "KeyDepth":p.bore+p.key_depth,"HolePitch":p.hole_pitch_diameter}
+        measured = {name:d.getObject(name).getRawValue() for name in dims}
+        assert all(abs(measured[n]-v)<1e-5 for n,v in dims.items()), (measured,dims)
+        fields = d.Template.EditableTexts
+        for key,text in table_values(g).items():
+            assert fields[key].strip()==text.strip(),(key,fields[key],text)
+        assert fields["Mass"]==f"{d.Gear.MassKg:.3g}".replace(".",","),fields["Mass"]
+        assert list(d.getObject(d.DrawingData.NotesName).Text)==requirements(p)
+        assert len(d.EndView.CosmeticVertexes)==4
+        svg = Path(scratch.name)/"probe.svg"
+        TechDrawGui.exportPageAsSvg(d.Page,str(svg))
+        root=ET.parse(svg)
+        labels = ["".join(node.itertext()).replace(",",".").strip()
+                  for node in root.iter() if node.tag.endswith("}text")]
+        if param in ("module","teeth"):
+            assert f"Ø{2*g.ra:g}" in labels,labels
+        if param == "bore":
+            assert f"Ø{p.bore:g} H7" in labels,labels
+        assert d.MainSection.HatchMaterialPath and len(d.MainSection.HatchStrokeTags)>20
+        # Circle arcs start at their exact radius in TechDraw local page units.
+        radii = []
+        for group in root.iter():
+            if group.get("stroke")!="#b5a06a" or not group.get("transform","").endswith(",1550,1460)"):
+                continue
+            for node in group:
+                data=node.get("d","")
+                if " C" in data:
+                    x,y=map(float,re.match(r"M([^,]+),([^ ]+)",data).groups())
+                    radii.append(math.hypot(x,y)/10)
+        assert any(abs(radius-g.r)<.001 for radius in radii),radii
+        assert any(abs(radius-p.hole_pitch_diameter/2)<.001 for radius in radii),radii
+        record({"parameter":param,"value":value,"reopened":reopened,"mass":d.Gear.MassKg,
+                "stamp_mass":fields["Mass"],"pitch_diameter":fields["GearPitchDiameter"],
+                "accuracy":fields["GearAccuracy"],"dimensions":measured})
+        d.Page.ViewObject.hide()
+        QtCore.QTimer.singleShot(350,lambda:close(d,param,value,old_mass,reopened))
+    except Exception:
+        fail()
+
+
+def close(d,param,value,old_mass,reopened):
+    try:
+        path=Path(scratch.name)/f"{param}.FCStd"
+        if not reopened:
+            d.saveAs(str(path))
+        App.closeDocument(d.Name)
+        if reopened:
+            QtCore.QTimer.singleShot(400,start)
+        else:
+            QtCore.QTimer.singleShot(400,lambda:reopen(path,param,value,old_mass))
+    except Exception:
+        fail()
+
+
+def reopen(path,param,value,old_mass):
+    try:
+        d = App.openDocument(str(path))
+        assert isinstance(d.DrawingData.Proxy,DrawingData)
+        d.Page.ViewObject.show()
+        d.DrawingData.touch()
+        d.recompute()
+        QtCore.QTimer.singleShot(2200,lambda:check(d,param,value,old_mass,True))
+    except Exception:
+        fail()
+
+
+QtCore.QTimer.singleShot(250,start)

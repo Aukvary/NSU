@@ -1,0 +1,29 @@
+"""Regenerate only the separate specification from an existing assembly."""
+import os
+import sys
+import traceback
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+import FreeCAD as App
+from PySide import QtCore,QtWidgets
+
+root=Path(__file__).resolve().parent
+sys.path[:0]=[str(root),str(root.parent/"12"),str(root.parent/"10/freecad")]
+
+from task13_parameters import POSITIONS
+from task13_parts import parameters
+from task13_specification import export_specification
+
+try:
+    output=Path(os.environ["TASK13_SPEC_DIR"])
+    source=App.openDocument(str(output.parent/"models/13-assembly.FCStd"))
+    p=parameters(source.Parameters)
+    masses={i:source.getObject(f"Part{i}").MassKg for i in POSITIONS}
+    App.closeDocument(source.Name)
+    with TemporaryDirectory() as work:
+        export_specification(p,masses,Path(work),output)
+except Exception:
+    traceback.print_exc()
+finally:
+    QtCore.QTimer.singleShot(0,QtWidgets.QApplication.instance().quit)

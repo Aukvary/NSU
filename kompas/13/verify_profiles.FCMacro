@@ -1,0 +1,52 @@
+"""Check the issued CAD files and the actual central sections of both gears."""
+import json
+import os
+import sys
+import traceback
+from pathlib import Path
+
+import FreeCAD as App
+import Part
+from PySide import QtCore,QtWidgets
+
+root=Path(__file__).resolve().parent
+sys.path[:0]=[str(root),str(root.parent/"12")]
+from task12_profile import sample,wire
+from task13_calculations import WorkingProfile,gear_geometry
+from task13_parts import V,Z,parameters
+
+folder=Path(os.environ["TASK13_MODELS"])
+out=Path(os.environ["TASK13_PROFILES_LOG"])
+results={}
+try:
+    for path in sorted(folder.glob("13-part-*.FCStd")):
+        d=App.openDocument(str(path))
+        obj=next(obj for obj in d.Objects if obj.Name.startswith("Part"))
+        assert obj.Proxy is not None
+        shape=obj.Shape
+        assert shape.isValid() and len(shape.Solids)==1
+        data={"volume_mm3":shape.Volume,"mass_kg":obj.MassKg}
+        if obj.Name in ("Part1","Part2"):
+            p=parameters(obj.Input)
+            g=WorkingProfile(gear_geometry(p,int(obj.Name[-1])-1))
+            face=Part.Face(Part.Wire(Part.makeCircle(g.ra+1,V(),Z)))
+            mid=shape.section(face)
+            rads=[edge.Curve.Radius for edge in mid.Edges if hasattr(edge.Curve,"Radius")]
+            data["tip_arc_count"]=sum(abs(r-g.ra)<1e-6 for r in rads)
+            data["root_arc_count"]=sum(abs(r-g.rf)<1e-6 for r in rads)
+            assert data["tip_arc_count"]==data["root_arc_count"]==g.p.teeth,data
+            _, flank=wire(g)
+            errors=[]
+            for edge,function,start,end in ((flank[0],g.fillet,0,g.fillet_end),
+                                             (flank[1],g.involute,g.t0,g.t1)):
+                errors.append(max(edge.distToShape(Part.Vertex(V(x,y,0)))[0]
+                                  for x,y in sample(function,start,end,301)))
+            data["root_and_flank_interpolation_error_mm"]=errors
+            assert max(errors)<1e-4,errors
+        results[path.name]=data
+        App.closeDocument(d.Name)
+except Exception:
+    results["error"]=traceback.format_exc()
+finally:
+    out.write_text(json.dumps(results,ensure_ascii=False,indent=2))
+    QtCore.QTimer.singleShot(0,QtWidgets.QApplication.instance().quit)

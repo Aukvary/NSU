@@ -1,0 +1,290 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:freecad="https://www.freecad.org/wiki/index.php?title=Svg_Namespace" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" baseProfile="tiny" height="297mm" version="1.2" viewBox="0 0 2100 2970" width="210mm">
+ <title>FreeCAD SVG Export</title>
+ <desc>Drawing page: Page exported from FreeCAD document: Task11Specification</desc>
+ <defs />
+ <g id="Page" inkscape:groupmode="layer" inkscape:label="TechDraw">
+  <g id="SpecA4.svg" style="stroke: none;" transform="scale(10.000000, 10.000000)">
+   <rect fill="#FFFFFF" height="297" id="paper-background" width="210" x="0" y="0" />
+   <path d="M20 5H205V292H20Z M20 252H205 M85 252V292 M85 267H205 M150 267V292 M150 272H205 M150 277H205 M27 252V262 M37 252V262 M60 252V262 M75 252V292 M20 262H85 M8 5H20V125H8Z M8 147H20V292H8Z" fill="none" stroke="#111111" stroke-width="0.5" />
+   <path d="M20 257H85 M20 267H85 M20 272H85 M20 277H85 M20 282H85 M20 287H85 M37 262V292 M155 272V277 M160 272V277 M165 267V277 M185 267V277 M13 5V125 M8 65H20 M13 147V292 M8 182H20 M8 207H20 M8 232H20 M8 267H20" fill="none" stroke="#111111" stroke-width="0.25" />
+   <g fill="#111111" font-family="GOST Type AU" font-style="normal">
+    <text data-fit-box="20 257 27 262" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 260.765179) matrix(1 0 -0.267949192431 1 0 0) translate(0 -260.765179)" x="20.2494088" y="260.765179">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Изм.</tspan>
+    </text>
+    <text data-fit-box="27 257 37 262" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 260.749107) matrix(1 0 -0.267949192431 1 0 0) translate(0 -260.749107)" x="27.2549021" y="260.749107">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Лист</tspan>
+    </text>
+    <text data-fit-box="37 257 60 262" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 260.39375) matrix(1 0 -0.267949192431 1 0 0) translate(0 -260.39375)" x="37.2525603" y="260.39375">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">№ докум.</tspan>
+    </text>
+    <text data-fit-box="60 257 75 262" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 260.75) matrix(1 0 -0.267949192431 1 0 0) translate(0 -260.75)" x="60.2525603" y="260.75">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Подп.</tspan>
+    </text>
+    <text data-fit-box="75 257 85 262" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 260.6625) matrix(1 0 -0.267949192431 1 0 0) translate(0 -260.6625)" x="75.2999299" y="260.6625">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Дата</tspan>
+    </text>
+    <text data-fit-box="20 262 37 267" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 265.392857) matrix(1 0 -0.267949192431 1 0 0) translate(0 -265.392857)" x="20.2520818" y="265.392857">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Разраб.</tspan>
+    </text>
+    <text data-fit-box="20 267 37 272" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 270.392857) matrix(1 0 -0.267949192431 1 0 0) translate(0 -270.392857)" x="20.2525603" y="270.392857">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Пров.</tspan>
+    </text>
+    <text data-fit-box="20 272 37 277" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 275.392857) matrix(1 0 -0.267949192431 1 0 0) translate(0 -275.392857)" x="19.716846" y="275.392857">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Т.контр.</tspan>
+    </text>
+    <text data-fit-box="20 282 37 287" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 285.392857) matrix(1 0 -0.267949192431 1 0 0) translate(0 -285.392857)" x="20.2525603" y="285.392857">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Н.контр.</tspan>
+    </text>
+    <text data-fit-box="20 287 37 292" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 290.75) matrix(1 0 -0.267949192431 1 0 0) translate(0 -290.75)" x="20.0739889" y="290.75">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Утв.</tspan>
+    </text>
+    <text data-fit-box="150 267 165 272" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 270.749107) matrix(1 0 -0.267949192431 1 0 0) translate(0 -270.749107)" x="154.590538" y="270.749107">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Лит.</tspan>
+    </text>
+    <text data-fit-box="165 267 185 272" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 270.749107) matrix(1 0 -0.267949192431 1 0 0) translate(0 -270.749107)" x="171.490158" y="270.749107">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Лист</tspan>
+    </text>
+    <text data-fit-box="185 267 205 272" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 270.749107) matrix(1 0 -0.267949192431 1 0 0) translate(0 -270.749107)" x="190.061414" y="270.749107">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Листов</tspan>
+    </text>
+    <text data-fit-box="85 252 205 267" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="10.24" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Designation" text-anchor="start" transform="translate(0 263) matrix(1 0 -0.267949192431 1 0 0) translate(0 -263)" x="123.779797" y="263">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">11.25945.00</tspan>
+    </text>
+    <text data-align="middle" data-fit-box="85 268 150 279" data-fit-turn="0" data-role="drawing-title" data-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="10.24" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Title" text-anchor="start" transform="translate(0 276.9925) matrix(1 0 -0.267949192431 1 0 0) translate(0 -276.9925)" x="97.7936816" y="276.9925">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Разъёмные</tspan>
+    </text>
+    <text data-align="middle" data-fit-box="85 279 150 291" data-fit-turn="0" data-role="drawing-title" data-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="10.24" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Subtitle" text-anchor="start" transform="translate(0 288.5025) matrix(1 0 -0.267949192431 1 0 0) translate(0 -288.5025)" x="89.3787976" y="288.5025">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">соединения №2</tspan>
+    </text>
+    <text data-fit-box="150 277 205 292" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="10.24" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Organization" text-anchor="start" transform="translate(0 287.4775) matrix(1 0 -0.267949192431 1 0 0) translate(0 -287.4775)" x="157.062178" y="287.4775">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">НГУ, 25945</tspan>
+    </text>
+    <text data-fit-box="37 262 75 267" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Author" text-anchor="start" transform="translate(0 265.6625) matrix(1 0 -0.267949192431 1 0 0) translate(0 -265.6625)" x="37.2999299" y="265.6625">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Долгих А. А.</tspan>
+    </text>
+    <text data-fit-box="75 262 85 267" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="2.633142857" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Date" text-anchor="start" transform="translate(0 265.4) matrix(1 0 -0.267949192431 1 0 0) translate(0 -265.4)" x="76.1854932" y="265.4">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">09.12.26</tspan>
+    </text>
+    <text data-fit-box="175 272 185 277" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Sheet" text-anchor="start" transform="translate(0 276.24875) matrix(1 0 -0.267949192431 1 0 0) translate(0 -276.24875)" x="178.443356" y="276.24875">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">1</tspan>
+    </text>
+    <text data-fit-box="185 272 205 277" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Sheets" text-anchor="start" transform="translate(0 276.24875) matrix(1 0 -0.267949192431 1 0 0) translate(0 -276.24875)" x="193.443356" y="276.24875">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">1</tspan>
+    </text>
+    <text data-fit-box="8 5 13 65" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 10.5 35) translate(0 36.325) matrix(1 0 -0.267949192431 1 0 0) translate(0 -36.325)" x="-1.32488657" y="36.325">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Перв. примен.</tspan>
+    </text>
+    <text data-fit-box="8 65 13 125" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 10.5 95) translate(0 96.325) matrix(1 0 -0.267949192431 1 0 0) translate(0 -96.325)" x="2.12720182" y="96.325">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Справ. №</tspan>
+    </text>
+    <text data-fit-box="8 147 13 182" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 10.5 164.5) translate(0 166.32125) matrix(1 0 -0.267949192431 1 0 0) translate(0 -166.32125)" x="-1.19618649" y="166.32125">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Подп. и дата</tspan>
+    </text>
+    <text data-fit-box="8 182 13 207" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 10.5 194.5) translate(0 195.8475) matrix(1 0 -0.267949192431 1 0 0) translate(0 -195.8475)" x="-0.702092604" y="195.8475">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Инв. № дубл.</tspan>
+    </text>
+    <text data-fit-box="8 207 13 232" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 10.5 219.5) translate(0 221.32125) matrix(1 0 -0.267949192431 1 0 0) translate(0 -221.32125)" x="-1.11232701" y="221.32125">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Взам. инв. №</tspan>
+    </text>
+    <text data-fit-box="8 232 13 267" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 10.5 249.5) translate(0 251.32125) matrix(1 0 -0.267949192431 1 0 0) translate(0 -251.32125)" x="-1.19618649" y="251.32125">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Подп. и дата</tspan>
+    </text>
+    <text data-fit-box="8 267 13 292" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 10.5 279.5) translate(0 281.34625) matrix(1 0 -0.267949192431 1 0 0) translate(0 -281.34625)" x="-0.702092604" y="281.34625">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Инв. № подл.</tspan>
+    </text>
+    <text data-fit-box="155 292 204 297" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 295.392857) matrix(1 0 -0.267949192431 1 0 0) translate(0 -295.392857)" x="171.40265" y="295.392857">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Формат  A4</tspan>
+    </text>
+    <text data-fit-box="85 292 135 297" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 295.39375) matrix(1 0 -0.267949192431 1 0 0) translate(0 -295.39375)" x="103.242903" y="295.39375">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Копировал</tspan>
+    </text>
+    <text data-fit-box="37 267 75 272" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Reviewer" text-anchor="start" transform="translate(0 270.392857) matrix(1 0 -0.267949192431 1 0 0) translate(0 -270.392857)" x="37.2525603" y="270.392857">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Гавриченко</tspan>
+    </text>
+    <text data-fit-box="75 267 85 272" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="2.633142857" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="ReviewerDate" text-anchor="start" transform="translate(0 270.4) matrix(1 0 -0.267949192431 1 0 0) translate(0 -270.4)" x="76.1854932" y="270.4">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">09.12.26</tspan>
+    </text>
+   </g>
+   <path d="M20 5H205V252H20Z M26 5V252 M32 5V252 M38 5V252 M90 5V252 M183 5V252 M192 5V252 M20 20H205" fill="none" stroke="#111111" stroke-width="0.5" />
+   <path d="M20 29.280H205 M20 38.560H205 M20 47.840H205 M20 57.120H205 M20 66.400H205 M20 75.680H205 M20 84.960H205 M20 94.240H205 M20 103.520H205 M20 112.800H205 M20 122.080H205 M20 131.360H205 M20 140.640H205 M20 149.920H205 M20 159.200H205 M20 168.480H205 M20 177.760H205 M20 187.040H205 M20 196.320H205 M20 205.600H205 M20 214.880H205 M20 224.160H205 M20 233.440H205 M20 242.720H205" fill="none" stroke-width="0.25" style="stroke:#111111" />
+   <g fill="#111111" font-family="GOST Type AU">
+    <text data-fit-box="20 5 26 20" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 23 12.5) translate(0 13.75) matrix(1 0 -0.267949192431 1 0 0) translate(0 -13.75)" x="15.3835163" y="13.75">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Формат</tspan>
+    </text>
+    <text data-fit-box="26 5 32 20" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 29 12.5) translate(0 14.24625) matrix(1 0 -0.267949192431 1 0 0) translate(0 -14.24625)" x="24.4856031" y="14.24625">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Зона</tspan>
+    </text>
+    <text data-fit-box="32 5 38 20" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 35 12.5) translate(0 14.25) matrix(1 0 -0.267949192431 1 0 0) translate(0 -14.25)" x="31.4876134" y="14.25">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Поз.</tspan>
+    </text>
+    <text data-fit-box="38 5 90 20" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 14.9946429) matrix(1 0 -0.267949192431 1 0 0) translate(0 -14.9946429)" x="47.6771922" y="14.9946429">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Обозначение</tspan>
+    </text>
+    <text data-fit-box="90 5 183 20" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 14.9946429) matrix(1 0 -0.267949192431 1 0 0) translate(0 -14.9946429)" x="118.585251" y="14.9946429">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Наименование</tspan>
+    </text>
+    <text data-fit-box="183 5 192 20" data-fit-turn="-90" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="rotate(-90 187.5 12.5) translate(0 14.25125) matrix(1 0 -0.267949192431 1 0 0) translate(0 -14.25125)" x="183.925113" y="14.25125">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Кол.</tspan>
+    </text>
+    <text data-fit-box="192 5 205 20" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="3.657142857" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 11.9791071) matrix(1 0 -0.267949192431 1 0 0) translate(0 -11.9791071)" x="193.905636" y="11.9791071">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Приме-</tspan>
+    </text>
+    <text data-fit-box="192 5 205 20" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 15.5133929) matrix(1 0 -0.267949192431 1 0 0) translate(0 -15.5133929)" x="193.014677" y="15.5133929">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">чание</tspan>
+    </text>
+    <text data-fit-box="90 29.28 183 38.56" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 35.7092857) matrix(1 0 -0.267949192431 1 0 0) translate(0 -35.7092857)" x="117.676032" y="35.7092857">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Документация</tspan>
+    </text>
+    <text data-fit-box="20 47.84 26 57.12" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec3_0" text-anchor="start" transform="translate(0 54.23) matrix(1 0 -0.267949192431 1 0 0) translate(0 -54.23)" x="20.4190206" y="54.23">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">А3</tspan>
+    </text>
+    <text data-fit-box="38 47.84 90 57.12" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec3_3" text-anchor="start" transform="translate(0 54.98) matrix(1 0 -0.267949192431 1 0 0) translate(0 -54.98)" x="37.0896589" y="54.98">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">11.25945.00 СБ</tspan>
+    </text>
+    <text data-fit-box="90 47.84 183 57.12" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec3_4" text-anchor="start" transform="translate(0 54.2657143) matrix(1 0 -0.267949192431 1 0 0) translate(0 -54.2657143)" x="89.8466315" y="54.2657143">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Сборочный чертёж</tspan>
+    </text>
+    <text data-fit-box="90 66.4 183 75.68" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 73.365) matrix(1 0 -0.267949192431 1 0 0) translate(0 -73.365)" x="126.604603" y="73.365">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Детали</tspan>
+    </text>
+    <text data-fit-box="20 84.96 26 94.24" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec7_0" text-anchor="start" transform="translate(0 91.35) matrix(1 0 -0.267949192431 1 0 0) translate(0 -91.35)" x="20.4923092" y="91.35">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">А4</tspan>
+    </text>
+    <text data-fit-box="32 84.96 38 94.24" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec7_2" text-anchor="start" transform="translate(0 92.0982143) matrix(1 0 -0.267949192431 1 0 0) translate(0 -92.0982143)" x="32.7762232" y="92.0982143">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">1</tspan>
+    </text>
+    <text data-fit-box="38 84.96 90 94.24" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec7_3" text-anchor="start" transform="translate(0 92.1) matrix(1 0 -0.267949192431 1 0 0) translate(0 -92.1)" x="37.0896589" y="92.1">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">11.25945.001</tspan>
+    </text>
+    <text data-fit-box="90 84.96 183 94.24" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec7_4" text-anchor="start" transform="translate(0 91.3857143) matrix(1 0 -0.267949192431 1 0 0) translate(0 -91.3857143)" x="90.0551206" y="91.3857143">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Пластина верх</tspan>
+    </text>
+    <text data-fit-box="183 84.96 192 94.24" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec7_5" text-anchor="start" transform="translate(0 92.0982143) matrix(1 0 -0.267949192431 1 0 0) translate(0 -92.0982143)" x="185.276223" y="92.0982143">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">1</tspan>
+    </text>
+    <text data-fit-box="20 94.24 26 103.52" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="5.12" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec8_0" text-anchor="start" transform="translate(0 100.63) matrix(1 0 -0.267949192431 1 0 0) translate(0 -100.63)" x="20.4923092" y="100.63">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">А4</tspan>
+    </text>
+    <text data-fit-box="32 94.24 38 103.52" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec8_2" text-anchor="start" transform="translate(0 101.381786) matrix(1 0 -0.267949192431 1 0 0) translate(0 -101.381786)" x="32.8312443" y="101.381786">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">2</tspan>
+    </text>
+    <text data-fit-box="38 94.24 90 103.52" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec8_3" text-anchor="start" transform="translate(0 101.38) matrix(1 0 -0.267949192431 1 0 0) translate(0 -101.38)" x="37.0896589" y="101.38">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">11.25945.002</tspan>
+    </text>
+    <text data-fit-box="90 94.24 183 103.52" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec8_4" text-anchor="start" transform="translate(0 101.374643) matrix(1 0 -0.267949192431 1 0 0) translate(0 -101.374643)" x="90.0551206" y="101.374643">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Пластина низ</tspan>
+    </text>
+    <text data-fit-box="183 94.24 192 103.52" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec8_5" text-anchor="start" transform="translate(0 101.378214) matrix(1 0 -0.267949192431 1 0 0) translate(0 -101.378214)" x="185.276223" y="101.378214">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">1</tspan>
+    </text>
+    <text data-fit-box="90 122.08 183 131.36" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" text-anchor="start" transform="translate(0 128.505714) matrix(1 0 -0.267949192431 1 0 0) translate(0 -128.505714)" x="107.970846" y="128.505714">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal">Стандартные изделия</tspan>
+    </text>
+    <text data-fit-box="32 140.64 38 149.92" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec13_2" text-anchor="start" transform="translate(0 147.78) matrix(1 0 -0.267949192431 1 0 0) translate(0 -147.78)" x="32.9015556" y="147.78">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">5</tspan>
+    </text>
+    <text data-fit-box="90 140.64 183 149.92" data-fit-turn="0" data-width-scale="0.9389389212" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec13_4" text-anchor="start" transform="translate(90.7274397 147.08) matrix(1 0 -0.267949192431 1 0 0) scale(0.9389389212 1) translate(-90.7274397 -147.08)" x="90.7274397" y="147.08">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Болт М6-6g×22.58 ГОСТ 7805-70</tspan>
+    </text>
+    <text data-fit-box="183 140.64 192 149.92" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec13_5" text-anchor="start" transform="translate(0 147.781786) matrix(1 0 -0.267949192431 1 0 0) translate(0 -147.781786)" x="185.331244" y="147.781786">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">2</tspan>
+    </text>
+    <text data-fit-box="32 149.92 38 159.2" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec14_2" text-anchor="start" transform="translate(0 157.061786) matrix(1 0 -0.267949192431 1 0 0) translate(0 -157.061786)" x="32.9755763" y="157.061786">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">6</tspan>
+    </text>
+    <text data-fit-box="90 149.92 183 159.2" data-fit-turn="0" data-width-scale="0.9389389212" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec14_4" text-anchor="start" transform="translate(90.7274397 156.36) matrix(1 0 -0.267949192431 1 0 0) scale(0.9389389212 1) translate(-90.7274397 -156.36)" x="90.7274397" y="156.36">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Винт А.М4-6g×12.48 ГОСТ 17473-80</tspan>
+    </text>
+    <text data-fit-box="183 149.92 192 159.2" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec14_5" text-anchor="start" transform="translate(0 157.061786) matrix(1 0 -0.267949192431 1 0 0) translate(0 -157.061786)" x="185.331244" y="157.061786">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">2</tspan>
+    </text>
+    <text data-fit-box="32 159.2 38 168.48" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec15_2" text-anchor="start" transform="translate(0 166.34) matrix(1 0 -0.267949192431 1 0 0) translate(0 -166.34)" x="32.1851064" y="166.34">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">7</tspan>
+    </text>
+    <text data-fit-box="90 159.2 183 168.48" data-fit-turn="0" data-width-scale="0.9389389212" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec15_4" text-anchor="start" transform="translate(90.7274397 165.64) matrix(1 0 -0.267949192431 1 0 0) scale(0.9389389212 1) translate(-90.7274397 -165.64)" x="90.7274397" y="165.64">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Винт А.М4-6g×11.48 ГОСТ 17475-80</tspan>
+    </text>
+    <text data-fit-box="183 159.2 192 168.48" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec15_5" text-anchor="start" transform="translate(0 166.341786) matrix(1 0 -0.267949192431 1 0 0) translate(0 -166.341786)" x="185.331244" y="166.341786">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">2</tspan>
+    </text>
+    <text data-fit-box="32 168.48 38 177.76" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec16_2" text-anchor="start" transform="translate(0 175.62) matrix(1 0 -0.267949192431 1 0 0) translate(0 -175.62)" x="32.8117154" y="175.62">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">8</tspan>
+    </text>
+    <text data-fit-box="90 168.48 183 177.76" data-fit-turn="0" data-width-scale="0.9389389212" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec16_4" text-anchor="start" transform="translate(90.7274397 175.627143) matrix(1 0 -0.267949192431 1 0 0) scale(0.9389389212 1) translate(-90.7274397 -175.627143)" x="90.7274397" y="175.627143">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Гайка М6-6H.5 ГОСТ 5915-70</tspan>
+    </text>
+    <text data-fit-box="183 168.48 192 177.76" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec16_5" text-anchor="start" transform="translate(0 175.62) matrix(1 0 -0.267949192431 1 0 0) translate(0 -175.62)" x="185.556735" y="175.62">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">4</tspan>
+    </text>
+    <text data-fit-box="32 177.76 38 187.04" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec17_2" text-anchor="start" transform="translate(0 184.898214) matrix(1 0 -0.267949192431 1 0 0) translate(0 -184.898214)" x="32.470392" y="184.898214">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">9</tspan>
+    </text>
+    <text data-fit-box="90 177.76 183 187.04" data-fit-turn="0" data-width-scale="0.9389389212" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec17_4" text-anchor="start" transform="translate(90.5334478 184.896429) matrix(1 0 -0.267949192431 1 0 0) scale(0.9389389212 1) translate(-90.5334478 -184.896429)" x="90.5334478" y="184.896429">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Заклёпка 4×20.00 ГОСТ 10299-80</tspan>
+    </text>
+    <text data-fit-box="183 177.76 192 187.04" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec17_5" text-anchor="start" transform="translate(0 184.901786) matrix(1 0 -0.267949192431 1 0 0) translate(0 -184.901786)" x="185.331244" y="184.901786">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">2</tspan>
+    </text>
+    <text data-fit-box="32 187.04 38 196.32" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec18_2" text-anchor="start" transform="translate(0 194.18) matrix(1 0 -0.267949192431 1 0 0) translate(0 -194.18)" x="31.2712836" y="194.18">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">10</tspan>
+    </text>
+    <text data-fit-box="90 187.04 183 196.32" data-fit-turn="0" data-width-scale="0.9389389212" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec18_4" text-anchor="start" transform="translate(90.5334478 194.176429) matrix(1 0 -0.267949192431 1 0 0) scale(0.9389389212 1) translate(-90.5334478 -194.176429)" x="90.5334478" y="194.176429">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Заклёпка 4×18.00 ГОСТ 10299-80</tspan>
+    </text>
+    <text data-fit-box="183 187.04 192 196.32" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec18_5" text-anchor="start" transform="translate(0 194.181786) matrix(1 0 -0.267949192431 1 0 0) translate(0 -194.181786)" x="185.331244" y="194.181786">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">2</tspan>
+    </text>
+    <text data-fit-box="32 196.32 38 205.6" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec19_2" text-anchor="start" transform="translate(0 203.458214) matrix(1 0 -0.267949192431 1 0 0) translate(0 -203.458214)" x="31.7047947" y="203.458214">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">11</tspan>
+    </text>
+    <text data-fit-box="90 196.32 183 205.6" data-fit-turn="0" data-width-scale="0.9389389212" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec19_4" text-anchor="start" transform="translate(90.5334478 203.454643) matrix(1 0 -0.267949192431 1 0 0) scale(0.9389389212 1) translate(-90.5334478 -203.454643)" x="90.5334478" y="203.454643">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Заклёпка 4×18.00 ГОСТ 10300-80</tspan>
+    </text>
+    <text data-fit-box="183 196.32 192 205.6" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec19_5" text-anchor="start" transform="translate(0 203.461786) matrix(1 0 -0.267949192431 1 0 0) translate(0 -203.461786)" x="185.331244" y="203.461786">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">2</tspan>
+    </text>
+    <text data-fit-box="32 205.6 38 214.88" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec20_2" text-anchor="start" transform="translate(0 212.741786) matrix(1 0 -0.267949192431 1 0 0) translate(0 -212.741786)" x="31.2796635" y="212.741786">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">12</tspan>
+    </text>
+    <text data-fit-box="90 205.6 183 214.88" data-fit-turn="0" data-width-scale="0.9389389212" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec20_4" text-anchor="start" transform="translate(90.5334478 212.736429) matrix(1 0 -0.267949192431 1 0 0) scale(0.9389389212 1) translate(-90.5334478 -212.736429)" x="90.5334478" y="212.736429">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Заклёпка 4×20.00 ГОСТ 10300-80</tspan>
+    </text>
+    <text data-fit-box="183 205.6 192 214.88" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec20_5" text-anchor="start" transform="translate(0 212.741786) matrix(1 0 -0.267949192431 1 0 0) translate(0 -212.741786)" x="185.331244" y="212.741786">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">2</tspan>
+    </text>
+    <text data-fit-box="32 214.88 38 224.16" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec21_2" text-anchor="start" transform="translate(0 222.02) matrix(1 0 -0.267949192431 1 0 0) translate(0 -222.02)" x="31.5408217" y="222.02">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">13</tspan>
+    </text>
+    <text data-fit-box="90 214.88 183 224.16" data-fit-turn="0" data-width-scale="0.9389389212" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec21_4" text-anchor="start" transform="translate(90.7274397 222.016429) matrix(1 0 -0.267949192431 1 0 0) scale(0.9389389212 1) translate(-90.7274397 -222.016429)" x="90.7274397" y="222.016429">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Шайба А.6.01.08кп.016 ГОСТ 11371-78</tspan>
+    </text>
+    <text data-fit-box="183 214.88 192 224.16" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec21_5" text-anchor="start" transform="translate(0 222.02) matrix(1 0 -0.267949192431 1 0 0) translate(0 -222.02)" x="185.556735" y="222.02">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">4</tspan>
+    </text>
+    <text data-fit-box="32 224.16 38 233.44" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec22_2" text-anchor="start" transform="translate(0 231.3) matrix(1 0 -0.267949192431 1 0 0) translate(0 -231.3)" x="31.6455197" y="231.3">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">14</tspan>
+    </text>
+    <text data-fit-box="90 224.16 183 233.44" data-fit-turn="0" data-width-scale="0.9389389212" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec22_4" text-anchor="start" transform="translate(90.7274397 230.6) matrix(1 0 -0.267949192431 1 0 0) scale(0.9389389212 1) translate(-90.7274397 -230.6)" x="90.7274397" y="230.6">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Шпилька М6-6g×20.58 ГОСТ 22032-76</tspan>
+    </text>
+    <text data-fit-box="183 224.16 192 233.44" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec22_5" text-anchor="start" transform="translate(0 231.301786) matrix(1 0 -0.267949192431 1 0 0) translate(0 -231.301786)" x="185.331244" y="231.301786">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">2</tspan>
+    </text>
+    <text data-fit-box="32 233.44 38 242.72" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec23_2" text-anchor="start" transform="translate(0 240.58) matrix(1 0 -0.267949192431 1 0 0) translate(0 -240.58)" x="31.3473962" y="240.58">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">15</tspan>
+    </text>
+    <text data-fit-box="90 233.44 183 242.72" data-fit-turn="0" data-width-scale="0.9389389212" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec23_4" text-anchor="start" transform="translate(90.7274397 239.869286) matrix(1 0 -0.267949192431 1 0 0) scale(0.9389389212 1) translate(-90.7274397 -239.869286)" x="90.7274397" y="239.869286">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">Штифт 6×12 ГОСТ 3128-70</tspan>
+    </text>
+    <text data-fit-box="183 233.44 192 242.72" data-fit-turn="0" data-width-scale="1" font-family="GOST Type AU" font-size="7.314285714" font-style="normal" font-synthesis="none" font-weight="normal" freecad:editable="Spec23_5" text-anchor="start" transform="translate(0 240.581786) matrix(1 0 -0.267949192431 1 0 0) translate(0 -240.581786)" x="185.331244" y="240.581786">
+     <tspan font-family="GOST Type AU" font-style="normal" font-synthesis="none" font-weight="normal" xml:space="preserve">2</tspan>
+    </text>
+    <path d="M117.976172 37.394286H155.023828" stroke-width="0.25" style="stroke:#111111" />
+    <path d="M126.904743 73.978571H146.095257" stroke-width="0.25" style="stroke:#111111" />
+    <path d="M108.574215 130.194286H164.425785" stroke-width="0.25" style="stroke:#111111" />
+   </g>
+  </g>
+  <g fill="none" fill-rule="evenodd" id="DrawingContent" stroke="black" stroke-linecap="square" stroke-linejoin="bevel" stroke-width="1" />
+ </g>
+</svg>

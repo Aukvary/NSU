@@ -1,0 +1,57 @@
+import os
+import sys
+import traceback
+from pathlib import Path
+
+import FreeCAD as App
+import Part
+from PySide import QtCore, QtWidgets
+
+src=Path(os.environ["TASK13_ROOT"])
+dest=Path(os.environ["TASK13_OUTPUT"])
+temp=Path(os.environ["TASK13_SESSION"])
+scheme=os.environ["KOMPAS_SCHEME"]
+sys.path[:0]=[str(src),str(src.parent/"12"),str(src.parent/"10/freecad")]
+
+from task13_assembly import assembly
+from task13_parameters import POSITIONS
+from task13_parts import component, input_object, parameters
+
+try:
+    d=App.newDocument("Task13")
+    state=assembly(d)
+    if scheme=="kompas":
+        from task13_verify import verify
+        verify(d,dest/"verification")
+        d.saveAs(str(dest/"models/13-assembly.FCStd"))
+        exchange=App.newDocument("Task13Exchange")
+        for pos in POSITIONS:
+            link=d.getObject(f"Component{pos}")
+            item=exchange.addObject("Part::Feature",f"Part{pos}")
+            item.Label=link.Label
+            item.Shape=link.Shape
+        exchange.recompute()
+        step_path=dest/"models/13-assembly.step"
+        Part.export(exchange.Objects,str(step_path))
+        shape=Part.read(str(step_path))
+        assert len(shape.Solids)==6 and shape.isValid()
+        App.closeDocument(exchange.Name)
+        for pos in POSITIONS:
+            model=App.newDocument(f"Task13Part{pos}")
+            part=component(model,input_object(model),pos)
+            model.recompute()
+            model.saveAs(str(dest/f"models/13-part-{pos:02d}.FCStd"))
+            App.closeDocument(model.Name)
+        App.setActiveDocument(d.Name)
+    from task13_drawings import build, export
+    p=parameters(state.Input)
+    masses={i:d.getObject(f"Part{i}").MassKg for i in POSITIONS}
+    pages=build(d,state,temp)
+    export(d,pages,dest/scheme)
+    from task13_specification import export_specification
+    export_specification(p,masses,temp,dest/scheme)
+    (temp/"complete").touch()
+except Exception:
+    traceback.print_exc()
+finally:
+    QtCore.QTimer.singleShot(0,QtWidgets.QApplication.instance().quit)

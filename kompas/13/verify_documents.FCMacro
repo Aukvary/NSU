@@ -1,0 +1,145 @@
+"""Reopen issued FCStd and exercise independent parameter changes in temporary copies."""
+import json
+import os
+import sys
+import traceback
+from math import isclose
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from time import monotonic
+
+import FreeCAD as App
+import Part
+from PySide import QtCore,QtWidgets
+
+root=Path(__file__).resolve().parent
+sys.path[:0]=[str(root),str(root.parent/"12"),str(root.parent/"10/freecad")]
+
+from task13_calculations import gear_geometry
+from task13_drawings import DrawingData,composition_rows,table_fields
+from task13_parameters import POSITIONS
+from task13_parts import axial_sizes,parameters,station
+
+issued=Path(os.environ["TASK13_VERIFY_ROOT"])
+result=Path(os.environ["TASK13_VERIFY_LOG"])
+directory=TemporaryDirectory(prefix="task13-verify-")
+tests=[("kompas","nominal",None),("monochrome","nominal",None),
+       ("kompas","module",3.05),("kompas","pinion_teeth",26),
+       ("kompas","gear_teeth",39),("kompas","pinion_shaft",20.5),
+       ("kompas","width_coefficient",9.2),("kompas","shaft_range",23.)]
+target=os.getenv("TASK13_VERIFY_CASE")
+palette=os.getenv("TASK13_VERIFY_SCHEME")
+queue=iter(row for row in tests if (target is None or row[1]==target)
+           and (palette is None or row[0]==palette))
+result.write_text("",encoding="utf-8")
+
+
+def record(item):
+    with result.open("a",encoding="utf-8") as out:
+        out.write(json.dumps(item,ensure_ascii=False)+"\n")
+
+
+def fail():
+    record({"error":traceback.format_exc()})
+    QtWidgets.QApplication.instance().quit()
+
+
+def start():
+    try:
+        job=next(queue,None)
+        if job is None:
+            step=Part.read(str(issued/"models/13-assembly.step"))
+            assert len(step.Solids)==6 and step.isValid()
+            record({"complete":True,"step_volume":step.Volume})
+            QtWidgets.QApplication.instance().quit()
+            return
+        scheme,name,value=job
+        doc=App.openDocument(str(issued/scheme/"13-assembly.FCStd"))
+        assert isinstance(doc.DrawingData.Proxy,DrawingData)
+        doc.Page.ViewObject.show()
+        doc.Page001.ViewObject.show()
+        if value is not None:
+            setattr(doc.Parameters,"pinion_shaft" if name=="shaft_range" else name,value)
+        doc.recompute()
+        QtCore.QTimer.singleShot(900,lambda:measure(doc,job,False,monotonic()+35))
+    except Exception:
+        fail()
+
+
+def checks(doc):
+    p=parameters(doc.Parameters)
+    d1,k1=station(p,0)
+    d2,k2=station(p,1)
+    g1,g2=[gear_geometry(p,i) for i in range(2)]
+    b,B=axial_sizes(p)
+    expected=dict(Bore1=d1,Bore2=d2,Hub1=1.5*d1,Hub2=1.5*d2,ShaftShoulder=1.2*d1,
+                  RimWidth=b,HubWidth=B,KeywayLength=k1.length,Chamfer1=2,Chamfer2=2,
+                  CenterDistance=g1.r+g2.r,Outside1=2*g1.ra,Outside2=2*g2.ra)
+    actual={name:doc.getObject(name).getRawValue() for name in expected}
+    assert all(isclose(actual[n],v,abs_tol=1e-4) for n,v in expected.items()),(actual,expected)
+    assert len(doc.Page.Views)>10 and len(doc.Page001.Views)>5
+    assert doc.Page.Scale==1 and doc.Page001.Scale==.5
+    assert len(doc.EndSimplified.CosmeticEdges)>90 and len(doc.MainSection.CosmeticEdges)>50
+    assert all(doc.Template.EditableTexts[key]==value for key,value in table_fields(p).items())
+    for pos in (7,8):
+        assert composition_rows(p)[pos][4]==doc.Template.EditableTexts[f"Key{pos}"]
+        assert doc.getObject(f"Part{pos}").Designation==composition_rows(p)[pos][4]
+    assert doc.Template.EditableTexts["Mass"]==f"{doc.Transmission.MassKg:.3g}".replace(".",",")
+    links=[doc.getObject(f"Component{i}") for i in POSITIONS]
+    assert all(l.Shape.isValid() and len(l.Shape.Solids)==1 for l in links)
+    assert abs(links[1].LinkPlacement.Base.y-expected["CenterDistance"])<1e-5
+    assert abs(doc.DetailedSource.Shape.BoundBox.YMax-(g1.r+g2.r+g2.ra))<.2
+    arcs=[edge.Curve for edge in doc.SimplifiedSource.Shape.Edges
+          if hasattr(edge.Curve,"Radius")]
+    assert any(abs(c.Radius-g2.ra)<1e-6 and abs(c.Location.y-g1.r-g2.r)<1e-6 for c in arcs)
+    return {"dimensions":actual,"mass":doc.Transmission.MassKg,
+            "detailed_edges":len(doc.DetailedSource.Shape.Edges),
+            "section_edges":len(doc.SectionSource.Shape.Edges)}
+
+
+def measure(doc,job,reopened,deadline):
+    try:
+        doc.recompute()
+        try:
+            row=checks(doc)
+        except (RuntimeError,AssertionError) as failure:
+            if monotonic()<deadline:
+                QtCore.QTimer.singleShot(500,lambda:measure(doc,job,reopened,deadline))
+                return
+            raise failure
+        record({**row,"style":job[0],"test":job[1],"parameter":job[2],"reopened":reopened})
+        doc.Page.ViewObject.hide()
+        doc.Page001.ViewObject.hide()
+        QtCore.QTimer.singleShot(350,lambda:close(doc,job,reopened))
+    except Exception:
+        fail()
+
+
+def close(doc,job,reopened):
+    try:
+        path=Path(directory.name)/f"{job[0]}-{job[1]}.FCStd"
+        if not reopened:
+            doc.saveAs(str(path))
+        App.closeDocument(doc.Name)
+        if reopened:
+            QtCore.QTimer.singleShot(500,start)
+        else:
+            QtCore.QTimer.singleShot(500,lambda:restore(path,job))
+    except Exception:
+        fail()
+
+
+def restore(path,job):
+    try:
+        d=App.openDocument(str(path))
+        assert isinstance(d.DrawingData.Proxy,DrawingData)
+        d.Page.ViewObject.show()
+        d.Page001.ViewObject.show()
+        d.DrawingData.touch()
+        d.recompute()
+        QtCore.QTimer.singleShot(900,lambda:measure(d,job,True,monotonic()+35))
+    except Exception:
+        fail()
+
+
+QtCore.QTimer.singleShot(250,start)

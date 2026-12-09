@@ -1,0 +1,105 @@
+"""Recompute, save a copy, reopen and check task 11 dimensions in desktop FreeCAD."""
+import json
+import math
+import os
+import traceback
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from time import monotonic
+
+import FreeCAD as App
+from PySide import QtCore, QtWidgets
+
+root = Path(os.environ["TASK11_VERIFY_ROOT"])
+report = Path(os.environ["TASK11_VERIFY_LOG"])
+scratch = TemporaryDirectory(prefix="task11-fcstd-")
+expected = {
+    "assembly-A3": {
+        "LeftPinOffset": 20, "RightPinOffset": 20, "PinToScrew": 24, "ColumnPitch": 18,
+        "ColumnSpan": 126, "BoltToPin": 24, "UpperThickness": 6, "LowerThickness": 6,
+        "AssemblyLength": 214, "AssemblyHeight": 36, "Width": 48, "RowPitch": 24, "PinDiameter": 6,
+        "LeftPinEngagement": 8.4, "BlindPinProjection": 2.4,
+        "SlotWidth44": 1.13, "SlotWidth62": 1.13, "RivetAngle98Bottom": 90,
+        "RivetAngle116Top": 90, "RivetAngle134Top": 90, "RivetAngle134Bottom": 90,
+        **{f"FastenerDiameter{x}": 4 for x in (44, 62, 80, 98, 116, 134)},
+        **{f"FastenerDiameter{x}": 6 for x in (152, 170)},
+    },
+    **{f"part-{position:02}-A4": {"Length": 214, "Width": 48, "Thickness": 6}
+       for position in (1, 2)},
+    "part-05-A4": {"Length": 22, "HeadHeight": 4, "ThreadLength": 18},
+    "part-06-A4": {"Length": 12, "HeadHeight": 2.8},
+    "part-07-A4": {"Length": 11},
+    "part-08-A4": {"Thickness": 5.2},
+    **{f"part-{position:02}-A4": {"Length": length}
+       for position, length in ((9, 20), (10, 18), (11, 18), (12, 20), (15, 12))},
+    "part-13-A4": {"Thickness": 1.6},
+    "part-14-A4": {"Length": 20, "InsertLength": 6, "NutThreadLength": 15},
+    "specification-A4": {},
+}
+files = list(sorted(root.glob("*/*.FCStd")))
+report.write_text("", encoding="utf-8")
+queue = iter((file, reopened) for file in files for reopened in (False, True))
+
+
+def log(data):
+    with report.open("a", encoding="utf-8") as file:
+        file.write(json.dumps(data, ensure_ascii=False) + "\n")
+
+
+def fail():
+    log({"error": traceback.format_exc()})
+    QtWidgets.QApplication.instance().quit()
+
+
+def start():
+    try:
+        try:
+            path, reopened = next(queue)
+        except StopIteration:
+            log({"complete": len(files)})
+            QtWidgets.QApplication.instance().quit()
+            return
+        saved = Path(scratch.name) / path.name
+        doc = App.openDocument(str(saved if reopened else path))
+        page = doc.Page
+        page.ViewObject.show()
+        dimensions = {item.Name: item for item in page.Views
+                      if item.TypeId == "TechDraw::DrawViewDimension"}
+        values = expected[path.stem.removeprefix("11-")]
+        assert dimensions.keys() == values.keys(), (path, dimensions.keys(), values.keys())
+        for item in page.Views:
+            if item.TypeId == "TechDraw::DrawViewPart":
+                item.touch()
+        doc.recompute(None, True)
+        deadline = monotonic() + 16
+        QtCore.QTimer.singleShot(1000, lambda: measure(path, reopened, saved, doc, dimensions, values, deadline))
+    except Exception:
+        fail()
+
+
+def measure(path, reopened, saved, doc, dimensions, values, deadline):
+    try:
+        actual = {name: item.getRawValue() for name, item in dimensions.items()}
+        if not all(math.isclose(actual[name], value, abs_tol=.001) for name, value in values.items()):
+            if monotonic() < deadline:
+                QtCore.QTimer.singleShot(500, lambda: measure(path, reopened, saved, doc, dimensions, values, deadline))
+                return
+            raise RuntimeError(f"{path}: {actual}, ожидалось {values}")
+        log({"file": str(path), "reopened": reopened, "dimensions": actual})
+        if not reopened:
+            doc.saveAs(str(saved))
+        doc.Page.ViewObject.hide()
+        QtCore.QTimer.singleShot(200, lambda: close(doc))
+    except Exception:
+        fail()
+
+
+def close(doc):
+    try:
+        App.closeDocument(doc.Name)
+        QtCore.QTimer.singleShot(300, start)
+    except Exception:
+        fail()
+
+
+QtCore.QTimer.singleShot(200, start)
