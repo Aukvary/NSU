@@ -4,7 +4,7 @@ import datetime
 import os
 
 STUDENT = "Долгих Алексей Александрович"
-AUTHOR = "Долгих А. А."
+AUTHOR = "Долгих"
 REVIEWER = "Гавриченко"
 ORGANIZATION = "НГУ, 25945"
 
