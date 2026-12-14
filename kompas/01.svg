@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:freecad="https://www.freecad.org/wiki/index.php?title=Svg_Namespace" width="297mm" height="210mm" viewBox="0 0 297 210">
+ <rect x="0" y="0" width="297" height="210" fill="#FFFFFF"/>
+ <g id="frame" fill="none" stroke="#0078C8" stroke-width="0.25">
+  <path d="M20 5H292V205H20Z"/>
+  <path d="M6 105V190"/><path d="M10 105V190"/><path d="M15 105V190"/><path d="M20 105V190"/><path d="M6 105H20"/><path d="M6 120H20"/><path d="M6 135H20"/><path d="M6 150H20"/><path d="M6 165H20"/><path d="M6 190H20"/>
+ </g>
+ <g font-family="GOST Type BU" font-size="5" fill="#000000" text-anchor="middle">
+  <text id="ministry" x="148.5" y="17" transform="translate(4.555136 0) skewX(-15)" freecad:editable="Ministry">Министерство науки и высшего образования Российской Федерации</text>
+  <text id="university" x="148.5" y="23" transform="translate(6.162831 0) skewX(-15)" freecad:editable="University">Новосибирский государственный университет</text>
+ </g>
+ <g font-family="GOST Type BU" fill="#000000">
+  <text id="specialty" x="280" y="58" transform="translate(15.541053 0) skewX(-15)" font-size="8" text-anchor="end" freecad:editable="Specialty">Специальность 09.03.03</text>
+  <text id="title" x="153" y="99" transform="translate(26.526970 0) skewX(-15)" font-size="18" text-anchor="middle" freecad:editable="Title">АЛЬБОМ ЧЕРТЕЖЕЙ</text>
+  <text id="course" x="153" y="112" transform="translate(30.010310 0) skewX(-15)" font-size="8" text-anchor="middle" freecad:editable="Course">по курсу «Компьютерная инженерная графика»</text>
+  <text id="student" x="36" y="134" transform="translate(35.905192 0) skewX(-15)" font-size="6" text-anchor="start" freecad:editable="Student">Выполнил студент группы 25945 Долгих А.А.</text>
+  <text id="teacher" x="36" y="149" transform="translate(39.924430 0) skewX(-15)" font-size="6" text-anchor="start" freecad:editable="Teacher">Преподаватель: Гавриченко Н.Е.</text>
+  <text id="cityyear" x="153" y="193" transform="translate(51.714194 0) skewX(-15)" font-size="6" text-anchor="middle" freecad:editable="CityYear">г. Новосибирск – 2026 г.</text>
+ </g>
+ <g font-family="GOST Type BU" font-size="1.8" fill="#000000" text-anchor="middle">
+  <text x="8" y="117.5" transform="rotate(-90 8 117.5)">Подп. и дата</text>
+  <text x="8" y="132.5" transform="rotate(-90 8 132.5)">Инв. № дубл.</text>
+  <text x="8" y="147.5" transform="rotate(-90 8 147.5)">Взам. инв. №</text>
+  <text x="8" y="177.5" transform="rotate(-90 8 177.5)">Инв. № подл.</text>
+ </g>
+</svg>
