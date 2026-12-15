@@ -1,140 +1,153 @@
--- 1.1
-DROP VIEW IF EXISTS v_airports;
-
-CREATE VIEW v_airports AS
+--  1.1
+CREATE VIEW bookings.v_airports AS
 SELECT
     airport_code,
     timezone,
-    coordinates[0] AS latitude,
-    coordinates[1] AS longitude
+    coordinates[1] AS latitude,
+    coordinates[0] AS longitude
 FROM
-    airports_data;
+    bookings.airports_data;
 
 SELECT
-    airport_code,
-    timezone,
-    latitude,
-    longitude
+    *
 FROM
-    v_airports
+    bookings.v_airports
 WHERE
     timezone LIKE 'Asia/%'
 ORDER BY
     latitude DESC
 LIMIT 5;
 
+-- Исходный код представления:
 SELECT
-    pg_get_viewdef('bookings.v_airports', TRUE);
+    pg_get_viewdef('bookings.v_airports'::REGCLASS, TRUE);
 
-CREATE OR REPLACE VIEW v_airports AS
+CREATE OR REPLACE VIEW bookings.v_airports AS
 SELECT
     airport_code,
     timezone,
-    coordinates[0] AS latitude,
-    coordinates[1] AS longitude,
+    coordinates[1] AS latitude,
+    coordinates[0] AS longitude,
     split_part(timezone, '/', 1) AS tz_region
 FROM
-    airports_data;
+    bookings.airports_data;
 
+-- Попытка вставить колонку в середину (ожидается ошибка).
+CREATE OR REPLACE VIEW bookings.v_airports AS
 SELECT
     airport_code,
     timezone,
-    latitude,
-    longitude,
-    tz_region
+    split_part(timezone, '/', 1) AS tz_region,
+    coordinates[1] AS latitude,
+    coordinates[0] AS longitude
 FROM
-    v_airports
-WHERE
-    timezone LIKE 'Asia/%'
-ORDER BY
-    latitude DESC
-LIMIT 5;
+    bookings.airports_data;
 
--- 1.2
-CREATE OR REPLACE VIEW v_routes_info AS
+-- CREATE OR REPLACE VIEW не позволяет менять порядок существующих колонок.
+-- Новые колонки можно добавлять только в конец.
+-- После ошибки представление остаётся без изменений.
+--  1.2
+CREATE VIEW bookings.v_routes_info AS
 SELECT
     r.route_no,
     lower(r.validity) AS valid_from,
     upper(r.validity) AS valid_to,
     r.departure_airport,
-    dep_a.timezone AS departure_timezone,
     r.arrival_airport,
-    arr_a.timezone AS arrival_timezone,
+    dep.timezone AS departure_timezone,
+    arr.timezone AS arrival_timezone,
     r.airplane_code,
-    ap.range AS airplane_range,
-    r.scheduled_time AS departure_time,
+    a.range,
+    r.scheduled_time,
     r.duration,
-    (EXTRACT(EPOCH FROM r.duration) / 60)::INTEGER AS duration_minutes,
+    extract(epoch FROM r.duration) / 60 AS duration_minutes,
     cardinality(r.days_of_week) AS flights_per_week,
-    CASE WHEN dep_a.timezone IS DISTINCT FROM arr_a.timezone THEN
+    CASE WHEN dep.timezone <> arr.timezone THEN
         'да'
     ELSE
         'нет'
-    END AS timezone_changed
+    END AS timezone_change
 FROM
-    routes r
-    JOIN airports_data dep_a ON dep_a.airport_code = r.departure_airport
-    JOIN airports_data arr_a ON arr_a.airport_code = r.arrival_airport
-    JOIN airplanes_data ap ON ap.airplane_code = r.airplane_code;
+    bookings.routes r
+    JOIN bookings.airports_data dep ON r.departure_airport = dep.airport_code
+    JOIN bookings.airports_data arr ON r.arrival_airport = arr.airport_code
+    JOIN bookings.airplanes_data a ON r.airplane_code = a.airplane_code;
 
 SELECT
     *
 FROM
-    v_routes_info
+    bookings.v_routes_info
 WHERE
     departure_airport = 'LED'
-    AND timezone_changed = 'да';
+    AND timezone_change = 'да';
 
--- 2.1
-CREATE OR REPLACE VIEW v_route_stats_aug AS
-WITH bounds AS (
-    SELECT
-        min(scheduled_departure) AS min_dt,
-        max(scheduled_departure) AS max_dt
-    FROM
-        flights
-)
+-- Ответ: всем участникам команды доступен один готовый запрос.
+-- Не нужно повторять JOIN и расчёты; логика хранится в одном месте.
+--  2.1
+SELECT
+    min(scheduled_departure),
+    max(scheduled_departure)
+FROM
+    bookings.flights;
+
+CREATE VIEW bookings.v_route_stats_aug AS
 SELECT
     f.route_no,
     r.departure_airport,
     r.arrival_airport,
     count(*) AS flights_cnt,
     count(*) FILTER (WHERE f.status = 'Cancelled') AS cancelled_cnt,
-    round(avg(EXTRACT(EPOCH FROM (f.actual_departure - f.scheduled_departure)) / 60.0)::NUMERIC, 2) AS avg_departure_delay_min
+    avg(extract(epoch FROM (f.actual_departure - f.scheduled_departure)) / 60) AS avg_delay_minutes
 FROM
-    flights AS f
-    CROSS JOIN bounds AS b
-    JOIN routes AS r ON r.route_no = f.route_no
-        AND f.scheduled_departure <@ r.validity
-WHERE
-    f.scheduled_departure >= b.min_dt
-    AND f.scheduled_departure <= b.max_dt
+    bookings.flights f
+    JOIN bookings.routes r ON f.route_no = r.route_no
+        AND r.validity @> f.scheduled_departure
 GROUP BY
     f.route_no,
     r.departure_airport,
     r.arrival_airport;
 
-DROP MATERIALIZED VIEW IF EXISTS mv_route_stats_aug;
-
-CREATE MATERIALIZED VIEW mv_route_stats_aug AS
+CREATE MATERIALIZED VIEW bookings.mv_route_stats_aug AS
 SELECT
     *
 FROM
-    v_route_stats_aug;
+    bookings.v_route_stats_aug;
 
+EXPLAIN ANALYZE
 SELECT
     *
 FROM
-    v_route_stats_aug
+    bookings.v_route_stats_aug
 WHERE
     departure_airport = 'SVO'
 ORDER BY
     flights_cnt DESC;
 
+EXPLAIN ANALYZE
 SELECT
     *
 FROM
-    mv_route_stats_aug
+    bookings.mv_route_stats_aug
+WHERE
+    departure_airport = 'SVO'
+ORDER BY
+    flights_cnt DESC;
+
+EXPLAIN ANALYZE
+SELECT
+    *
+FROM
+    bookings.v_route_stats_aug
+WHERE
+    departure_airport = 'SVO'
+ORDER BY
+    flights_cnt DESC;
+
+EXPLAIN ANALYZE
+SELECT
+    *
+FROM
+    bookings.mv_route_stats_aug
 WHERE
     departure_airport = 'SVO'
 ORDER BY
@@ -147,122 +160,107 @@ SELECT
 FROM
     pg_class
 WHERE
-    relname IN ('v_route_stats_aug', 'mv_route_stats_aug');
+    relnamespace = 'bookings'::REGNAMESPACE
+    AND relname IN ('v_route_stats_aug', 'mv_route_stats_aug');
 
--- 2.2
--- 2.2
-DROP VIEW IF EXISTS v_seats_by_class;
-
-DROP MATERIALIZED VIEW IF EXISTS mv_seats_by_class;
-
-DROP TABLE IF EXISTS seats_copy;
-
-CREATE TABLE seats_copy AS
+-- Ответ: обычное представление хранит определение запроса и вычисляет
+-- результат при обращении. Материализованное хранит готовые строки на диске,
+-- поэтому обычно читается быстрее, но занимает дополнительное место.
+-- Фактическое время и размер нужно записать после запуска в своей базе.
+--  2.2
+CREATE TABLE bookings.my_seats AS
 SELECT
     *
 FROM
-    seats;
+    bookings.seats;
 
-CREATE OR REPLACE VIEW v_seats_by_class AS
+CREATE VIEW bookings.v_seat_stats AS
 SELECT
     airplane_code,
     fare_conditions,
     count(*) AS seats_cnt
 FROM
-    seats_copy
+    bookings.my_seats
 GROUP BY
     airplane_code,
     fare_conditions;
 
-CREATE MATERIALIZED VIEW mv_seats_by_class AS
+CREATE MATERIALIZED VIEW bookings.mv_seat_stats AS
 SELECT
-    airplane_code,
-    fare_conditions,
-    count(*) AS seats_cnt
+    *
 FROM
-    seats_copy
-GROUP BY
-    airplane_code,
-    fare_conditions;
+    bookings.v_seat_stats;
 
-DELETE FROM seats_copy
+-- До удаления:
+SELECT
+    *
+FROM
+    bookings.v_seat_stats
+WHERE
+    airplane_code = '32N';
+
+SELECT
+    *
+FROM
+    bookings.mv_seat_stats
+WHERE
+    airplane_code = '32N';
+
+DELETE FROM bookings.my_seats
 WHERE airplane_code = '32N'
     AND fare_conditions = 'Business';
 
+-- После удаления:
 SELECT
     *
 FROM
-    v_seats_by_class
+    bookings.v_seat_stats
 WHERE
-    airplane_code = '32N'
-ORDER BY
-    fare_conditions;
-
-SELECT
-    *
-FROM
-    mv_seats_by_class
-WHERE
-    airplane_code = '32N'
-ORDER BY
-    fare_conditions;
-
-REFRESH MATERIALIZED VIEW mv_seats_by_class;
+    airplane_code = '32N';
 
 SELECT
     *
 FROM
-    mv_seats_by_class
+    bookings.mv_seat_stats
 WHERE
-    airplane_code = '32N'
-ORDER BY
-    fare_conditions;
+    airplane_code = '32N';
 
--- 3.1.
-DO $$
-BEGIN
-    IF NOT EXISTS (
-        SELECT
-            1
-        FROM
-            pg_roles
-        WHERE
-            rolname = 'analysts') THEN
-    CREATE ROLE analysts NOLOGIN;
-END IF;
-    IF NOT EXISTS (
-        SELECT
-            1
-        FROM
-            pg_roles
-        WHERE
-            rolname = 'ops') THEN
-    CREATE ROLE ops NOLOGIN;
-END IF;
-    IF NOT EXISTS (
-        SELECT
-            1
-        FROM
-            pg_roles
-        WHERE
-            rolname = 'anna') THEN
-    CREATE ROLE anna LOGIN PASSWORD 'anna123';
-END IF;
-    IF NOT EXISTS (
-        SELECT
-            1
-        FROM
-            pg_roles
-        WHERE
-            rolname = 'oleg') THEN
-    CREATE ROLE oleg LOGIN PASSWORD 'oleg123';
-END IF;
-END
-$$;
+REFRESH MATERIALIZED VIEW bookings.mv_seat_stats;
 
-GRANT analysts TO anna;
+SELECT
+    *
+FROM
+    bookings.mv_seat_stats
+WHERE
+    airplane_code = '32N';
 
-GRANT ops TO oleg;
+-- Ответ 1: материализованное представление хранит результат прошлого
+-- вычисления и не обновляется автоматически при DELETE.
+-- Ответ 2: REFRESH выполняет владелец, администратор или роль с нужным
+-- правом вручную либо по расписанию, когда необходимо обновить данные.
+-- Ответ 3: при обычном REFRESH запросы на чтение блокируются до окончания
+-- обновления.
+--  3. Подготовка
+SELECT
+    has_schema_privilege('public', 'bookings', 'USAGE') AS public_schema,
+    has_table_privilege('public', 'bookings.tickets', 'SELECT') AS public_tickets;
+
+REVOKE USAGE ON SCHEMA bookings FROM PUBLIC;
+
+REVOKE SELECT ON ALL TABLES IN SCHEMA bookings FROM PUBLIC;
+
+SELECT
+    has_schema_privilege('public', 'bookings', 'USAGE') AS public_schema,
+    has_table_privilege('public', 'bookings.tickets', 'SELECT') AS public_tickets;
+
+--  3.1
+CREATE ROLE analysts NOLOGIN;
+
+CREATE ROLE ops NOLOGIN;
+
+CREATE USER anna IN ROLE analysts;
+
+CREATE USER oleg IN ROLE ops;
 
 SELECT
     r.rolname AS member,
@@ -277,10 +275,45 @@ ORDER BY
     group_role,
     member;
 
--- 3.2
+--  3.2
+SET ROLE anna;
+
+SELECT
+    CURRENT_USER,
+    SESSION_USER;
+
+-- Ожидается ошибка: нет USAGE на схему.
+SELECT
+    *
+FROM
+    bookings.v_routes_info
+LIMIT 5;
+
+RESET ROLE;
+
+SELECT
+    CURRENT_USER;
+
 GRANT USAGE ON SCHEMA bookings TO analysts;
 
-GRANT SELECT ON bookings.v_routes_info TO analysts;
+SET ROLE anna;
+
+SELECT
+    CURRENT_USER;
+
+-- Ожидается ошибка: нет SELECT на представление.
+SELECT
+    *
+FROM
+    bookings.v_routes_info
+LIMIT 5;
+
+RESET ROLE;
+
+SELECT
+    CURRENT_USER;
+
+GRANT SELECT ON bookings.v_routes_info, bookings.v_route_stats_aug, bookings.mv_route_stats_aug TO analysts;
 
 SET ROLE anna;
 
@@ -288,59 +321,101 @@ SELECT
     CURRENT_USER,
     SESSION_USER;
 
+-- Теперь чтение представлений разрешено.
 SELECT
     *
 FROM
-    bookings.v_routes_info;
+    bookings.v_routes_info
+LIMIT 5;
 
 SELECT
     *
 FROM
-    bookings.routes;
+    bookings.mv_route_stats_aug
+LIMIT 5;
+
+-- Ожидаются ошибки: на исходные таблицы права не выдавались.
+SELECT
+    *
+FROM
+    bookings.routes
+LIMIT 5;
 
 SELECT
     *
 FROM
-    bookings.airports_data;
+    bookings.airports_data
+LIMIT 5;
+
+SELECT
+    *
+FROM
+    bookings.airplanes_data
+LIMIT 5;
 
 RESET ROLE;
 
-REVOKE SELECT ON bookings.v_routes_info FROM analysts;
-
-REVOKE USAGE ON SCHEMA bookings FROM analysts;
-
--- 3.3
-CREATE OR REPLACE VIEW bookings.v_tickets_masked AS
 SELECT
-    t.ticket_no,
-    t.book_ref,
-    LEFT (BTRIM(t.passenger_name),
-        1) || '. ' || UPPER(REGEXP_REPLACE(BTRIM(t.passenger_name), '^.*[[:space:]]+', '')) AS passenger_name,
-    REPEAT('*', GREATEST (LENGTH(t.passenger_id) - 4, 0)) ||
-    RIGHT (t.passenger_id,
-        4) AS document_masked,
-    CASE WHEN t.outbound THEN
-        'Туда'
+    CURRENT_USER;
+
+-- Ответ 1: обычное представление проверяет доступ к исходным таблицам
+-- по правам владельца представления, а не Анны (по умолчанию).
+-- Ответ 2: USAGE разрешает обращаться к объектам внутри схемы,
+-- но не выдаёт права на сами объекты.
+-- Ответ 3: права группы автоматически получают её участники,
+-- поэтому их не нужно выдавать каждому пользователю отдельно.
+-- Ответ 4: current_user = anna, session_user = postgres.
+--  3.3
+CREATE VIEW bookings.v_tickets_masked AS
+SELECT
+    ticket_no,
+    book_ref,
+    upper(
+    LEFT (passenger_name, 1)) || '. ' || upper(substring(passenger_name FROM position(' ' IN passenger_name) + 1)) AS passenger_name,
+    repeat('*', greatest (length(passenger_id) - 4, 0)) ||
+    RIGHT (passenger_id,
+        4) AS passenger_id,
+    CASE WHEN outbound THEN
+        'туда'
     ELSE
-        'Обратно'
+        'обратно'
     END AS direction
 FROM
-    bookings.tickets t;
+    bookings.tickets;
 
 GRANT USAGE ON SCHEMA bookings TO ops;
 
 GRANT SELECT ON bookings.v_tickets_masked TO ops;
 
--- 3.3
 SET ROLE oleg;
 
 SELECT
-    CURRENT_USER,
-    SESSION_USER;
+    CURRENT_USER;
+
+-- Чтение разрешено: документы замаскированы.
+SELECT
+    *
+FROM
+    bookings.v_tickets_masked
+LIMIT 10;
+
+-- Ожидаются ошибки: у Олега нет SELECT на tickets и v_routes_info.
+SELECT
+    *
+FROM
+    bookings.tickets
+LIMIT 5;
 
 SELECT
     *
 FROM
-    bookings.v_tickets_masked;
+    bookings.v_routes_info
+LIMIT 5;
 
 RESET ROLE;
+
+SELECT
+    CURRENT_USER;
+
+-- Ответ: Олег может читать только выданное ему представление.
+-- Полный номер документа и представление аналитиков ему недоступны.
